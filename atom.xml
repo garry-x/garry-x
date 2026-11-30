@@ -11,7 +11,24 @@
   <rights>All rights reserved 2026, Garry Xu</rights>
   <subtitle>Recording Life</subtitle>
   <title>Garry's Blog</title>
-  <updated>2026-11-29T00:56:35.738Z</updated>
+  <updated>2026-11-30T00:42:53.393Z</updated>
+  <entry>
+    <author>
+      <name>Garry Xu</name>
+    </author>
+    <category term="AI日报" scheme="https://garryx.com/categories/AI%E6%97%A5%E6%8A%A5/"/>
+    <category term="AI" scheme="https://garryx.com/tags/AI/"/>
+    <category term="人工智能" scheme="https://garryx.com/tags/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/"/>
+    <category term="日报" scheme="https://garryx.com/tags/%E6%97%A5%E6%8A%A5/"/>
+    <id>https://garryx.com/2026/11/30/ai-daily-2026-11-30/</id>
+    <link href="https://garryx.com/2026/11/30/ai-daily-2026-11-30/"/>
+    <published>2026-11-30T00:00:00.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="今日速览">🔦]]>
+    </summary>
+    <title>【AI 日报】美新规封堵中企境外租用英伟达算力，智谱月之暗面受波及</title>
+    <updated>2026-11-30T00:42:53.393Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Garry Xu</name>
@@ -335,22 +352,5 @@
     </summary>
     <title>【AI 日报】Anthropic发布Fable 5.2，千个智能体30小时完成费马大定理形式化证明</title>
     <updated>2026-11-14T00:27:59.301Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Garry Xu</name>
-    </author>
-    <category term="AI日报" scheme="https://garryx.com/categories/AI%E6%97%A5%E6%8A%A5/"/>
-    <category term="AI" scheme="https://garryx.com/tags/AI/"/>
-    <category term="人工智能" scheme="https://garryx.com/tags/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/"/>
-    <category term="日报" scheme="https://garryx.com/tags/%E6%97%A5%E6%8A%A5/"/>
-    <id>https://garryx.com/2026/11/09/ai-daily-2026-11-09/</id>
-    <link href="https://garryx.com/2026/11/09/ai-daily-2026-11-09/"/>
-    <published>2026-11-09T00:00:00.000Z</published>
-    <summary>
-      <![CDATA[<h2 id="🔦-今日速览"><a href="#🔦-今日速览" class="headerlink" title="🔦 今日速览"></a><a href="#🔦-今日速览" title="🔦 今日速览"></a>🔦]]>
-    </summary>
-    <title>【AI 日报】黄仁勋承认婚外情，英伟达董事会启动”外国情报目标”独立调查</title>
-    <updated>2026-11-14T00:27:59.264Z</updated>
   </entry>
 </feed>
