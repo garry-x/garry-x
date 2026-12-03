@@ -11,7 +11,24 @@
   <rights>All rights reserved 2026, Garry Xu</rights>
   <subtitle>Recording Life</subtitle>
   <title>Garry's Blog</title>
-  <updated>2026-11-30T00:42:53.393Z</updated>
+  <updated>2026-12-03T00:40:24.493Z</updated>
+  <entry>
+    <author>
+      <name>Garry Xu</name>
+    </author>
+    <category term="AI日报" scheme="https://garryx.com/categories/AI%E6%97%A5%E6%8A%A5/"/>
+    <category term="AI" scheme="https://garryx.com/tags/AI/"/>
+    <category term="人工智能" scheme="https://garryx.com/tags/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/"/>
+    <category term="日报" scheme="https://garryx.com/tags/%E6%97%A5%E6%8A%A5/"/>
+    <id>https://garryx.com/2026/12/03/ai-daily-2026-12-03/</id>
+    <link href="https://garryx.com/2026/12/03/ai-daily-2026-12-03/"/>
+    <published>2026-12-03T00:00:00.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="今日速览">🔦]]>
+    </summary>
+    <title>【AI 日报】黄仁勋国会承认芯片流入中国，司法部向英伟达发出传票</title>
+    <updated>2026-12-03T00:40:24.493Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Garry Xu</name>
@@ -335,22 +352,5 @@
     </summary>
     <title>【AI 日报】Anthropic IPO定价曝光：每股70-78美元，七巨头260亿基石认购</title>
     <updated>2026-11-14T00:27:59.337Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Garry Xu</name>
-    </author>
-    <category term="AI日报" scheme="https://garryx.com/categories/AI%E6%97%A5%E6%8A%A5/"/>
-    <category term="AI" scheme="https://garryx.com/tags/AI/"/>
-    <category term="人工智能" scheme="https://garryx.com/tags/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/"/>
-    <category term="日报" scheme="https://garryx.com/tags/%E6%97%A5%E6%8A%A5/"/>
-    <id>https://garryx.com/2026/11/10/ai-daily-2026-11-10/</id>
-    <link href="https://garryx.com/2026/11/10/ai-daily-2026-11-10/"/>
-    <published>2026-11-10T00:00:00.000Z</published>
-    <summary>
-      <![CDATA[<h2 id="🔦-今日速览"><a href="#🔦-今日速览" class="headerlink" title="🔦 今日速览"></a>🔦 今日速览</h2><p>Anthropic周一发布旗舰模型Claude Fable 5.2与Mythos]]>
-    </summary>
-    <title>【AI 日报】Anthropic发布Fable 5.2，千个智能体30小时完成费马大定理形式化证明</title>
-    <updated>2026-11-14T00:27:59.301Z</updated>
   </entry>
 </feed>
