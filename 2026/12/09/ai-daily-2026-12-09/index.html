@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+
+<title>【AI 日报】Google发布Nano Banana 3：图像模型进入&#34;图层级编辑&#34;时代，英伟达10-Q今日大限 | Garry&#39;s Blog</title>
+<meta name="description" content="🔦 今日速览 12月8日，Google DeepMind发布Nano Banana 3图像模型，支持把图片拆成可编辑图层、单对象隔离修改与8K输出，已向Gemini/搜索/Adobe全线铺开。同日，曼哈顿联邦检察官解封补充起诉书，首起针对英伟达芯片走私的刑事指控落地——中国籍商人邵书伟被指经手25亿美元服务器转运；A">
+<meta name="author" content="Garry Xu">
+<meta name="keywords" content="AI,人工智能,日报">
+
+<!-- Open Graph -->
+<meta property="og:title" content="【AI 日报】Google发布Nano Banana 3：图像模型进入&#34;图层级编辑&#34;时代，英伟达10-Q今日大限 | Garry&#39;s Blog">
+<meta property="og:description" content="🔦 今日速览 12月8日，Google DeepMind发布Nano Banana 3图像模型，支持把图片拆成可编辑图层、单对象隔离修改与8K输出，已向Gemini/搜索/Adobe全线铺开。同日，曼哈顿联邦检察官解封补充起诉书，首起针对英伟达芯片走私的刑事指控落地——中国籍商人邵书伟被指经手25亿美元服务器转运；A">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://garryx.com/2026/12/09/ai-daily-2026-12-09/">
+<meta property="og:image" content="https://garryx.com/covers/cover-ai-daily-2026-12-09.png">
+<meta property="og:site_name" content="Garry&#39;s Blog">
+<meta property="og:locale" content="zh_CN">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="【AI 日报】Google发布Nano Banana 3：图像模型进入&#34;图层级编辑&#34;时代，英伟达10-Q今日大限 | Garry&#39;s Blog">
+<meta name="twitter:description" content="🔦 今日速览 12月8日，Google DeepMind发布Nano Banana 3图像模型，支持把图片拆成可编辑图层、单对象隔离修改与8K输出，已向Gemini/搜索/Adobe全线铺开。同日，曼哈顿联邦检察官解封补充起诉书，首起针对英伟达芯片走私的刑事指控落地——中国籍商人邵书伟被指经手25亿美元服务器转运；A">
+<meta name="twitter:image" content="https://garryx.com/covers/cover-ai-daily-2026-12-09.png">
+
+<link rel="canonical" href="https://garryx.com/2026/12/09/ai-daily-2026-12-09/">
+
+<!-- Schema.org JSON-LD -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"【AI 日报】Google发布Nano Banana 3：图像模型进入\"图层级编辑\"时代，英伟达10-Q今日大限 | Garry's Blog","description":"🔦 今日速览 12月8日，Google DeepMind发布Nano Banana 3图像模型，支持把图片拆成可编辑图层、单对象隔离修改与8K输出，已向Gemini/搜索/Adobe全线铺开。同日，曼哈顿联邦检察官解封补充起诉书，首起针对英伟达芯片走私的刑事指控落地——中国籍商人邵书伟被指经手25亿美元服务器转运；A","url":"https://garryx.com/2026/12/09/ai-daily-2026-12-09/","image":"https://garryx.com/covers/cover-ai-daily-2026-12-09.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://garryx.com/2026/12/09/ai-daily-2026-12-09/"},"datePublished":"2026-12-09T00:00:00.000Z","dateModified":"2026-12-09T00:09:00.596Z","author":{"@type":"Person","name":"Garry Xu"},"publisher":{"@type":"Organization","name":"Garry's Blog","logo":{"@type":"ImageObject","url":"https://garryx.com/images/avatar.png"}},"keywords":"AI,人工智能,日报","articleSection":"AI日报"}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css?v=28">
+
+<link rel="alternate" type="application/atom+xml" title="Garry&#39;s Blog" href="/atom.xml">
+
+
+
+<!-- hexo injector head_end start -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.12.0/dist/katex.min.css">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/hexo-math@4.0.0/dist/style.css">
+<!-- hexo injector head_end end --><meta name="generator" content="Hexo 5.4.2"></head>
+<body>
+    <header class="site-header">
+    <div class="container header-inner">
+        <a href="/" class="site-brand">
+            <span class="brand-text">Garry&#39;s Blog</span>
+        </a>
+        <nav class="site-nav">
+            
+                <a class="nav-link " href="/">Home</a>
+            
+                <a class="nav-link " href="/ai-daily">Daily</a>
+            
+                <a class="nav-link " href="/archives">Archives</a>
+            
+                <a class="nav-link " href="/tags">Tags</a>
+            
+                <a class="nav-link " href="/about">About</a>
+            
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+            </button>
+        </nav>
+    </div>
+</header>
+
+    <main class="main">
+        
+<article class="post-detail">
+    <div class="reading-progress" id="reading-progress"></div>
+    <aside class="toc-sidebar" id="toc-sidebar">
+        <div class="toc-title">目录</div>
+        <nav class="toc-nav" id="toc-nav"></nav>
+    </aside>
+    <div class="container narrow">
+        <header class="post-header">
+            
+            <div class="post-header-category">
+                
+                    <a href="/categories/AI%E6%97%A5%E6%8A%A5/">AI日报</a>
+                
+            </div>
+            
+            <h1 class="post-title">【AI 日报】Google发布Nano Banana 3：图像模型进入&#34;图层级编辑&#34;时代，英伟达10-Q今日大限</h1>
+            <div class="post-header-meta">
+                <time datetime="2026-12-09T00:00:00.000Z">
+                    2026年12月9日
+                </time>
+                
+                <span class="sep"></span>
+                <div class="post-header-tags">
+                    
+                        <a href="/tags/AI/">#AI</a>
+                    
+                        <a href="/tags/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/">#人工智能</a>
+                    
+                        <a href="/tags/%E6%97%A5%E6%8A%A5/">#日报</a>
+                    
+                </div>
+                
+            </div>
+        </header>
+
+        <div class="post-content" id="post-content">
+            <h2 id="今日速览">🔦 今日速览</h2>
+<p>12月8日，Google DeepMind发布Nano Banana
+3图像模型，支持把图片拆成可编辑图层、单对象隔离修改与8K输出，已向Gemini/搜索/Adobe全线铺开。同日，曼哈顿联邦检察官解封补充起诉书，首起针对英伟达芯片走私的刑事指控落地——中国籍商人邵书伟被指经手25亿美元服务器转运；Anthropic同步宣布禁止用Claude开发密码破解方法。国内，阿里发布视频模型HappyWan，单次直出45秒、价格仅为Seedance
+2.5的三到五成。英伟达10-Q今日大限、黄仁勋明日再赴国会、博通今晚财报，构成AI算力链的三重检验。</p>
+<p><strong>趋势1</strong>：AI图像从"生成"转向"可编辑生产力工具"
+<strong>趋势2</strong>：芯片走私执法从行政调查升级为刑事指控
+<strong>趋势3</strong>：视频生成进入"一次成片"与价格战阶段</p>
+<hr />
+<h2 id="国际动态">🌍 国际动态</h2>
+<h3 id="google发布nano-banana-3图层级编辑8k输出全线接入gemini与adobe">1.
+Google发布Nano Banana 3：图层级编辑、8K输出，全线接入Gemini与Adobe</h3>
+<p><strong>事件简述</strong>：12月8日，Google
+DeepMind正式发布新一代图像模型Nano Banana
+3，官方称其为"最精确的图像模型"。核心升级不在生成画质，而在编辑方式：用户可通过点击、涂画或提示词选中图中任意对象单独修改，其余场景保持不变；平面图片可拆分为多个可编辑图层，支持透明背景导出、十六进制色值精确调color、字体替换，且角色与主体在多轮编辑中保持一致。API与Google
+Flow支持SVG矢量导出及实时文字编辑，原生1K/2K生成可放大至4K/8K。所有输出均带SynthID水印与C2PA内容凭证。模型已接入Gemini应用、Google搜索、Antigravity，Adobe、Figma
+Weave等第三方工具同步上线；API付费层已GA。Google称Nano
+Banana系列累计生成图片已超500亿张。
+<strong>关键数据</strong>：单对象隔离编辑｜图层拆分｜<strong>8K</strong>超分｜SVG矢量导出｜系列累计生成<strong>500亿+</strong>张
+<strong>影响分析</strong>：图像AI的竞争焦点正从"抽卡式生成"转向"专业工作流嵌入"——图层与矢量输出直接对标设计师的PSD/AI文件习惯，Google把图像能力塞进搜索、办公与Adobe生态，对Canva、Adobe生成式工具构成正面竞争。
+📅12月8日（Google官方博客+Gemini API更新日志）</p>
+<h3
+id="首起英伟达芯片走私刑事指控落地中国籍商人邵书伟被起诉涉案25亿美元">2.
+首起英伟达芯片走私刑事指控落地：中国籍商人邵书伟被起诉，涉案25亿美元</h3>
+<p><strong>事件简述</strong>：12月8日，曼哈顿联邦检察官办公室解封一份补充起诉书，新增被告、中国籍商人邵书伟（Shuwei
+Shao，52岁）——这是已知首起与英伟达芯片转移相关的刑事起诉。起诉书指控邵书伟以多家公司为掩护，为新加坡云服务商Megaspeed及其客户（包括一家与中国军方有关联的科技集团）采购搭载英伟达B200、H200芯片的超微电脑服务器并转运中国，涉案金额约<strong>25亿美元</strong>。他与超微电脑联合创始人廖益贤（Wally
+Liaw，今年3月已被起诉、作无罪抗辩）及销售经理张瑞沧（仍在逃）共谋；第三名被告孙廷玮已于10月认罪。被告被控违反《出口管制改革法》、共谋走私与共谋欺诈美国。检方特别指出：英伟达2025年2月已将Megaspeed列入停供名单，但采购此后仍在继续。英伟达与Megaspeed公司本身均未被起诉。
+<strong>关键数据</strong>：<strong>25亿美元</strong>服务器｜新增第4名被告｜英伟达停供后采购仍持续｜卢特尼克称"体现BIS大量工作"
+<strong>影响分析</strong>：出口管制执法正从商务部行政调查升级为
+DOJ刑事指控，且首次把"停供名单失效"写进起诉书——管制名单的执行漏洞与刑事追责并行，英伟达对华合规敞口的司法化程度超出市场预期。
+📅12月8日（美东，曼哈顿联邦法院解封；AP/路透/中央社多源）</p>
+<h3 id="anthropic更新使用政策禁止用claude开发或改进密码破解方法">3.
+Anthropic更新使用政策：禁止用Claude开发或改进密码破解方法</h3>
+<p><strong>事件简述</strong>：12月8日，Anthropic官网宣布扩展网络安全防护措施，正式禁止用户利用Claude开发或改进"破解现实系统中广泛部署的密码技术"的方法，以及求解现代密码技术所依赖的数学问题。限制涵盖现行标准加密算法、后量子加密算法与安全通信协议，适用于所有客户（包括网络安全验证计划参与者）。新防护已在Claude
+Opus 5.5、Fable 5.2、Mythos
+5.2上线，预计影响不到<strong>0.006%</strong>的Opus会话。Anthropic强调此举不针对正常加密工程应用或漏洞修复，但承认部分密码学及数学研究可能被误拦截。此前一inged周，NSA被曝正考虑限制AI企业的密码学研究（路透12月7日），OpenAI与Anthropic也已宣布2027上半年完成向抗量子密码迁移。
+<strong>关键数据</strong>：影响<strong>&lt;0.006%</strong>
+Opus会话｜覆盖标准+后量子加密｜NSA拟推"上世纪90年代以来最严密码管控"
+<strong>影响分析</strong>：从公司自我约束（11月底论文风波后的联署）走向写进使用政策的硬性禁令，AI实验室正在把"密码学能力"当作与生化同级的受限领域管理——这对学术界的密码学研究可及性将产生实际影响。
+📅12月8日（Anthropic官网+CNBC；财联社12月9日转译）</p>
+<h3
+id="openai用codex协助追踪.net致命漏洞cve-2026-142748评分9.8微软当日补丁">4.
+OpenAI用Codex协助追踪.NET致命漏洞：CVE-2026-142748评分9.8，微软当日补丁</h3>
+<p><strong>事件简述</strong>：12月8日，OpenAI发布博文介绍其"关键软件漏洞协调响应"机制：Searchlight
+Cyber研究员Adam
+Kues借助Codex与OpenAI的Daybreak模型，在Windows平台.NET中发现严重漏洞（代号NemesIIS），涉及Exchange
+Server与SharePoint
+Server共用软件的逻辑缺陷。OpenAI用Codex分析两款产品二进制文件并独立验证：Exchange服务器上攻击者<strong>无需登录</strong>即可远程执行代码，SharePoint则需内容编辑权限账户。双方12月2日联合报告微软并通知CISA，微软12月8日Patch
+Tuesday发布修复（CVE-2026-142748，CVSS 9.8 Critical），影响.NET
+Framework 3.5及4.6.2-4.8.1（.NET
+5+不受影响）。补丁开发期间，OpenAI还用Codex设计并测试了临时防护措施。
+<strong>关键数据</strong>：CVSS
+<strong>9.8</strong>｜报告到补丁仅<strong>6天</strong>｜Exchange未认证RCE｜Codex+Daybreak辅助追踪
+<strong>影响分析</strong>：这是继6月HTTP.sys零日后Codex第二次公开署名Patch
+Tuesday漏洞——AI正同时成为漏洞的"发现者"与"修复协作者"，OpenAI借此卡位"AI安全基础设施"角色，防守方抢先窗口期正在被压缩。
+📅12月8日（OpenAI官方博客；微软同日Patch Tuesday；IT之家12月9日）</p>
+<h3 id="特斯拉与spacex终止合并谈判估值谈不拢特斯拉单日暴跌10.36">5.
+特斯拉与SpaceX终止合并谈判：估值谈不拢，特斯拉单日暴跌10.36%</h3>
+<p><strong>事件简述</strong>：12月7日，特斯拉与SpaceX分别向SEC提交8-K文件，宣布终止潜在业务合并谈判——双方特别委员会未能就估值等关键条款达成一致。特斯拉已解散特别委员会并终止顾问合作；SpaceX特别委员会同样解散，公司将继续独立发展。消息公布后特斯拉周一收跌<strong>10.36%</strong>报368.12美元（盘前一度跌超11%），SpaceX收跌2.89%。马斯克10月曾证实两家公司各组建独立董事委员会研究合并，因其同时执掌两公司存在利益冲突而未参与。周二（12月8日）美股反弹中特斯拉续跌0.93%。分析师Ives仍预期双方终将达成交易。
+<strong>关键数据</strong>：特斯拉单日<strong>-10.36%</strong>｜8-K双文件确认｜SpaceX周一<strong>-2.89%</strong>｜标普500当日两大拖累之一
+<strong>影响分析</strong>：马斯克版图的"内部整合"叙事受挫——市场原本给合并预期计入的协同溢价一夜清零；对SpaceX独立IPO后的估值锚定、以及特斯拉"AI+机器人+太空"多元叙事的资本定价都是直接利空。
+📅12月7日（SEC 8-K文件；12月8日续跌）</p>
+<hr />
+<h3 id="英伟达10-q今日大限连跌四日累跌16.3黄仁勋明日再赴国会">6.
+英伟达10-Q今日大限：连跌四日累跌16.3%，黄仁勋明日再赴国会</h3>
+<p><strong>事件简述</strong>：英伟达12月7日（周一）收跌<strong>5.72%</strong>报130.87美元，连续第四个交易日下跌、较12月1日收盘累跌约16.3%，盘中低点126.54美元逼近52周低点124.50美元，市值约3.15万亿美元。按照SEC规则，公司必须在12月9日（今日）前补交截至10月25日的第三财季10-Q——这是英伟达自2006年以来首次延迟提交季报；12月4日的延迟通知披露了财务报告内控"重大缺陷"、董事会对黄仁勋的独立调查、以及台受管制产品出货合规重审三项并行事项。黄仁勋将于12月10日（周四）出席众议院情报委员会涉密闭门听证会。周二美股企稳中英伟达仍微跌0.77%，市场紧盯今日文件。同期博通与Adobe今晚（美东周三）盘后发布财报，美联储议息决议北京时间周四凌晨3点公布（加息25bp概率约95%）。
+<strong>关键数据</strong>：四连跌累跌<strong>16.3%</strong>｜10-Q截止<strong>12月9日</strong>｜Q3营收<strong>1158亿美元</strong>（+103%）｜英伟达合规团队仅26人
+<strong>影响分析</strong>：10-Q的"风险因素"章节是否计提前期出口管制潜在罚款、内控整改时间表是否具体，将决定这波治理折价是"利空出尽"还是二次探底；治理风险正在成为英伟达估值的独立变量。
+📅12月7日（周一收盘数据）；10-Q截止12月9日、国会听证12月10日</p>
+<h3
+id="博通今晚财报ai营收指引217亿美元检验定制芯片需求anthropic-2027放量在即">7.
+博通今晚财报：AI营收指引217亿美元检验定制芯片需求，Anthropic
+2027放量在即</h3>
+<p><strong>事件简述</strong>：博通（AVGO）将于美东12月9日盘后发布第四财季财报，公司此前指引该季营收约<strong>348亿美元</strong>（同比+93%），其中AI半导体营收<strong>217亿美元</strong>（同比+236%）；市场共识为调整后EPS
+3.83美元、营收约348.8亿美元。管理层已给出2027财年AI营收<strong>1150亿美元</strong>、2028财年<strong>2300亿美元</strong>的长期目标，并强调"已锁定供应实现翻倍"。Cantor
+Fitzgerald分析师维持600美元目标价，核心逻辑是Anthropic预计2027年成为博通最大XPU客户、部署5吉瓦TPU
+v8i（每吉瓦内容价值200-300亿美元）。预测市场Kalshi定价营收中枢约350亿美元，Polymarket给出AI营收超220亿美元的概率为52%。博通周一收跌2.19%报310.22美元，年内累跌约10%。
+<strong>关键数据</strong>：Q4
+AI半导体指引<strong>217亿美元</strong>（+236%）｜FY27目标<strong>1150亿</strong>｜FY28目标<strong>2300亿</strong>｜共识EPS
+<strong>$3.83</strong>
+<strong>影响分析</strong>：作为定制AI芯片（XPU）龙头，博通的业绩与指引是观察"去英伟达化"算力需求成色的关键窗口——若AI营收兑现且长期目标不动，定制芯片对GPU的替代叙事将获得订单层面的硬验证。
+📅12月9日（美东盘后，财报日历11月9日官宣）</p>
+<hr />
+<h2 id="国内动态">🇨🇳 国内动态</h2>
+<h3
+id="阿里发布视频模型happywan单次直出45秒价格打到seedance-2.5的三到五成">1.
+阿里发布视频模型HappyWan：单次直出45秒，价格打到Seedance
+2.5的三到五成</h3>
+<p><strong>事件简述</strong>：12月8日，阿里巴巴发布新一代视频生成大模型HappyWan（寓意"万千想象，快乐发生"），由ATH多模态生成实验室在通义万相（Wan）与HappyHorse基础上集中人才算力打造，实验室负责人为郑波。这是全球首个可一次性生成<strong>45秒</strong>视频的模型（此前行业上限30秒，含MiniMax
+11月24日的H3-Highspeed），支持最多<strong>70组</strong>全模态参考输入（50张图片+10个视频+10个音频）、数十种语言与方言、时间戳精准编辑。定价大幅下探：标准版480P/720P/1080P分别为<strong>0.3元/秒、0.6元/秒、1.2元/秒</strong>，约为字节Seedance
+2.5的30-50%。模型已上线官网、千问AI平台、千问办公、千问App、LibTV及Flova等平台。
+<strong>关键数据</strong>：单次<strong>45秒</strong>直出｜<strong>70组</strong>参考素材｜720P仅<strong>0.6元/秒</strong>｜DataEye预计2026年AI剧漫剧市场<strong>400亿元</strong>
+<strong>影响分析</strong>：视频生成赛道正从"拼时长画质"进入"拼单价与成片率"阶段——阿里以价格优势直指字节Seedance占据的AI短剧基本盘（2026上半年占AI剧模型收入约69%），"一次成片"能力则直接降低AI短剧的分镜与剪辑成本。
+📅12月8日（阿里发布；科创板日报/北京商报/凤凰网多源）</p>
+<h3 id="minimax伙伴日闫俊杰承认m3做得非常不好m4内部自评仅50分">2.
+MiniMax伙伴日：闫俊杰承认M3"做得非常不好"，M4内部自评仅50分</h3>
+<p><strong>事件简述</strong>：12月6日MiniMax
+2026伙伴日（上海西岸），创始人闫俊杰首次公开登台，直言此前发布的M3模型"做得非常不好"，根因是当时公司只有一个部门在做语言模型。12月3日发布的M4（总参数<strong>2.74万亿</strong>、单Token激活660亿、百万上下文）被他评价为"可能是目前国内最好的模型"，但内部只打<strong>50分</strong>。过去五个月公司完成组织重构：全公司围绕"把智能推向更前沿"单一目标运转，重新理解Founder
+Mode。技术层面，为应对国内HBM短缺，M4采用自研MSA2稀疏注意力+MFlashKV（KV缓存下沉SSD，占用降至1/4），已在华为昇腾950DT、平头哥真武M890超节点完成推理优化；配套推理降本工具Harness将开源。视频模型H3开源四个月下载超<strong>2.05亿次</strong>、衍生仓库1893个。
+<strong>关键数据</strong>：M4总参数<strong>2.74万亿</strong>｜内部评分<strong>50/100</strong>｜H3下载<strong>2.05亿次</strong>｜RL算力占比20%→计划50%
+<strong>影响分析</strong>：创始人公开承认旗舰模型失利并给出组织归因，在国内大模型圈极为罕见——这既是M4"重回前沿"叙事的诚信背书，也把MiniMax从"全栈布局"强行收敛回"单点突破"，后续M系列迭代才是检验这场组织手术成色的标准。
+📅12月6日（伙伴日演讲；M4发布于12月3日已另报）</p>
+<hr />
+<h2 id="今日论文">📄 今日论文</h2>
+<h3
+id="imitation-imports-a-teachers-mistakes-selection-entrenches-the-students-own">1.
+Imitation Imports a Teacher's Mistakes; Selection Entrenches the
+Student's Own</h3>
+<p><strong>作者</strong>：Liang Yue, Lekai Chen, Alvaro Velasquez, Eric
+A. Vance, Ashutosh Trivedi（5人）
+<strong>核心贡献</strong>：用"教师模型的错误"作为可追踪标签，系统比较蒸馏与选择两种后训练路径的错误传递机制：证明蒸馏以1-p权重吸入学生从未犯过的错误（p为学生本就给出该标签的概率），而基于自身采样的选择式学习在p=0处权重归零、无法导入新错误，但会固化学生与教师共有的错误。审计"部分同意"标签可移除79%的额外错误标签，RL下新问题准确率再+5.0分。
+<strong>为什么重要</strong>：为"蒸馏会毒化模型"与"自训练会内卷"两大业界直觉给出了首个可证明的定量框架——post-training管线里该审计哪类标签，有了明确答案。
+📄 <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.11691">arXiv:2612.11691</a>
+📅12月7日</p>
+<h3
+id="the-ai-efficient-market-hypothesis-ensemble-arbitrage-and-model-monoculture">2.
+The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model
+Monoculture</h3>
+<p><strong>作者</strong>：Surbhi Goel, Meena Jagadeesan, Michael Kearns,
+Sophia Pi, Aaron Roth（5人，含宾大Kearns/Roth）
+<strong>核心贡献</strong>：把金融无套利原理移植到AI模型市场，提出"AI有效市场假说"（AIEMH）：在任一时刻，遵守推理预算的简单集成方法不应显著跑赢单模型成本-性能前沿。作者证明无套利条件会强制模型单一化（monoculture）——投票集成无套利意味着可负担模型的错误高度集中于共享难题核；路由集成无套利排除了显著的专业化模型；验证器选择无套利意味着所有模型在几乎相同查询上系统性失败。在MMLU商业模型季度快照上验证了理论预测。
+<strong>为什么重要</strong>：为"各家大模型错误高度相关"这一经验观察提供了市场均衡层面的解释——即使训练数据与架构完全不同，无套利也会把模型群推向单一化，对模型多样性政策与集成产品策略都有直接含义。
+📄 <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.11677">arXiv:2612.11677</a>
+📅12月7日</p>
+<h3
+id="hive-graph-valued-probabilistic-latent-memory-for-cooperative-multi-agent-lms">3.
+HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative
+Multi-Agent LMs</h3>
+<p><strong>作者</strong>：Omer Haq（独著）
+<strong>核心贡献</strong>：提出HIVE架构，用持久化的概率潜变量图（而非语言解码-再编码）作为多智能体系统的通信介质：分布式经验被同化进图表示并直接调制各智能体的观测与策略网络，潜节点数与智能体数解耦、支持异构骨干与
+directed 通信。作者推导了联合分布及其一阶独立、固定连通、确定性特例，并
+develop
+了贝叶斯滤波、序贯重要性采样、变分学习与联合策略优化；共享图不确定性甚至在条件独立策略下诱发行动依赖。目前为架构与数学预印本，实证评估进行中。
+<strong>为什么重要</strong>：与昨日四厂商"可互操作上下文"标准倡议形成有趣对照——当行业在语言层统一智能体互联协议时，这篇工作探索直接绕过语言的潜通信层，为"智能体间到底该说什么语言"提供了另一条技术路线。
+📄 <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.11675">arXiv:2612.11675</a>
+📅12月7日</p>
+<h3
+id="outcome-gated-reread-credit-zero-hyperparameter-token-level-credit-assignment-for-grounded-rlvr">4.
+Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit
+Assignment for Grounded RLVR</h3>
+<p><strong>作者</strong>：Jinyuan Zhang（独著）
+<strong>核心贡献</strong>：针对GRPO类方法把单一序列优势均匀广播到失败轨迹所有token的问题（一个无依据数值会陪绑惩罚正确事实与合法语法），提出ARG规则：仅在语法有效的混合组失败上调用冻结的单遍重读标签器（零生成token、零新增参数），以中心化权重w=1+p-p̄保持均值守恒与严格界。252次隔离运行、102,224次验证预测（Qwen2.5-1.5B/3B、Llama-3.2-3B、未见API调用、零样本RAGTruth）上准确率+7.42pp、幻觉指令-8.58pp，12/12种子一致，在线开销仅1.39%。
+<strong>为什么重要</strong>：工具日志报告、API调用、检索摘要等"接地生成"任务里，错误往往只占个别token——ARG给了RLVR社区一个零超参、可直接落地的token级信用分配方案。
+📄 <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.11646">arXiv:2612.11646</a>
+📅12月7日</p>
+<hr />
+<h2 id="值得关注">💡 值得关注</h2>
+<p><strong>LiteLLM获Kleiner
+Perkins领投2470万美元</strong>：开源AI网关LiteLLM宣布融资，Kleiner
+Perkins领投，First Harmonic、Y
+Combinator、Gravity、Pioneer跟投；ARR超2500万美元、12个月增长6倍，客户含Okta、NASA、英伟达、AT&amp;T、辉瑞。企业AI支出碎片化下，"模型访问控制层"成为资本热点。
+📅12月8日（PRNewswire官方公告）</p>
+<p><strong>AMD晋升Papermaster为总裁兼CTO</strong>：AMD宣布Mark
+Papermaster升任总裁兼首席技术官，四名高管升任执行副总裁——此前他已担任COO兼CTO，此次晋升进一步巩固其在AMD内部的二号位角色。
+📅12月8日（readaitime快讯，Yahoo Finance源）</p>
+<p><strong>英伟达发布Health
+Validation工具</strong>：NVIDIA开发者博客12月8日上线"AI工厂GPU节点健康验证"工具文档：在节点交付工作负载前检查GPU、NVLink、CPU/NUMA拓扑、Xid错误与InfiniBand链路抖动，输出PASS/WARNING/CRITICAL结构化判定，可接入Slurm
+prolog或K8s pre-flight。 📅12月8日（NVIDIA Developer Blog）</p>
+<p><em>本篇为周三日报（24小时窗口：12月8日08:00至12月9日08:00
+CST，含美东12月8日周二交易日与盘后事件）。去重说明：黄仁勋12月1日众院闭门/12月3日参院听证及253页笔录（12-07/12-08已覆盖）、NSA密码研究限制提案与OpenAI/Anthropic联署（12-06/12-08已覆盖，本期收录Anthropic使用政策禁令这一新层面）、MiniMax
+M4发布本体（12-03，12-05已覆盖，本期仅收伙伴日复盘）、Jane
+Street入股CoreWeave（12-07已覆盖）、中国电信Xing4.1（12-06已覆盖）、Interoperable
+Context工作组（12-07已覆盖）不再重复。拒收记录：宇树科技科创板上市（实际8月19日上市，readaitime
+12/9快讯recycled，08-19/20已覆盖）；Meta-AMD认股权证约10%股份（2月事件，readaitime再刷）；Marvell收购Lumentum（11月2日官宣，11-03已覆盖）；超微电脑三人被起诉本体（3月19日事件，本期收录的是其补充起诉新增邵书伟这一新层面）；特朗普"金融崩盘"表态（12月2-3日，超窗）；BAAJA法案签署（12月3日，超窗）；Nadella"内部风险"长文（10月10日旧文再刷）；Every公司1750万美元A轮（11月25日，超窗）；英伟达市值蒸发2万亿多空观点（TIKR观点文，无独立事件触发点）。</em></p>
+
+        </div>
+
+        <div class="post-share">
+            <span class="post-share-label">分享到</span>
+            <button class="share-btn share-wechat" id="share-wechat" aria-label="微信分享">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8.691 2.188C3.891 2.188 0 5.476 0 9.53c0 2.212 1.17 4.203 3.002 5.55a.59.59 0 0 1 .213.665l-.39 1.48c-.019.07-.048.141-.048.213 0 .163.13.295.29.295a.326.326 0 0 0 .167-.054l1.903-1.114a.864.864 0 0 1 .717-.098 10.16 10.16 0 0 0 2.837.403c.276 0 .543-.027.811-.05-.857-2.578.157-4.972 1.932-6.446 1.703-1.415 3.882-1.98 5.853-1.838-.576-3.583-4.196-6.348-8.596-6.348zM5.785 5.991c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 0 1-1.162 1.178A1.17 1.17 0 0 1 4.623 7.17c0-.651.52-1.18 1.162-1.18zm5.813 0c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 0 1-1.162 1.178 1.17 1.17 0 0 1-1.162-1.178c0-.651.52-1.18 1.162-1.18zm5.34 2.867c-1.797-.052-3.746.512-5.28 1.786-1.72 1.428-2.687 3.72-1.78 6.22.942 2.453 3.666 4.229 6.884 4.229.826 0 1.622-.12 2.361-.336a.722.722 0 0 1 .598.082l1.584.926a.272.272 0 0 0 .14.047c.134 0 .24-.111.24-.247 0-.06-.023-.12-.038-.177l-.327-1.233a.582.582 0 0 1-.023-.156.49.49 0 0 1 .201-.398C23.024 18.48 24 16.82 24 14.98c0-3.21-2.931-5.837-6.656-6.088V8.89c-.135-.01-.27-.027-.407-.03zm-2.53 3.274c.535 0 .969.44.969.982a.976.976 0 0 1-.969.983.976.976 0 0 1-.969-.983c0-.542.434-.982.97-.982zm4.844 0c.535 0 .969.44.969.982a.976.976 0 0 1-.969.983.976.976 0 0 1-.969-.983c0-.542.434-.982.969-.982z"/></svg>
+                <span>微信</span>
+            </button>
+            <a class="share-btn share-weibo" id="share-weibo" href="#" target="_blank" rel="noopener" aria-label="微博分享">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M10.098 20.323c-3.977.391-7.414-1.406-7.672-4.02-.259-2.609 2.759-5.047 6.74-5.441 3.979-.394 7.413 1.404 7.671 4.018.259 2.6-2.759 5.049-6.739 5.443zM9.05 17.219c-.384.616-1.208.884-1.829.602-.612-.279-.793-.991-.406-1.593.379-.595 1.176-.861 1.793-.601.622.263.82.972.442 1.592zm1.27-1.627c-.141.237-.449.353-.689.253-.236-.09-.313-.361-.177-.586.138-.227.436-.346.672-.24.239.09.315.36.194.573zm.176-2.719c-1.893-.493-4.033.45-4.857 2.118-.836 1.704-.026 3.591 1.886 4.21 1.983.64 4.318-.341 5.132-2.179.8-1.793-.201-3.642-2.161-4.149zm7.563-1.224c-.346-.105-.579-.18-.405-.649.389-1.061.428-1.978.008-2.635-.793-1.242-2.964-1.175-5.458-.034 0 0-.783.343-.583-.279.383-1.215.324-2.229-.27-2.816-1.35-1.334-4.947.047-8.028 3.084C1.199 10.49 0 12.598 0 14.403c0 3.459 4.438 5.558 8.783 5.558 5.693 0 9.482-3.307 9.482-5.933 0-1.588-1.339-2.488-2.206-2.779zm1.719-5.615c-.077.203-.255.34-.46.36l-.349.031c-.22.019-.287-.104-.162-.271l.137-.183c.106-.141.149-.306.122-.466-.026-.157-.124-.291-.267-.366l-.331-.176c-.22-.116-.28-.298-.146-.46.133-.163.361-.22.574-.128l.331.176c.355.188.588.53.641.923.025.182.004.368-.09.56zm2.024-2.187c-.182.477-.603.8-1.087.843l-.824.073c-.518.045-.675-.244-.38-.641l.323-.431c.252-.335.357-.728.295-1.095-.06-.368-.29-.68-.63-.86l-.782-.416c-.517-.276-.659-.699-.344-1.081.314-.383.853-.517 1.354-.252l.781.416c.889.473 1.468 1.325 1.602 2.309.06.454.01.917-.308 1.135z"/></svg>
+                <span>微博</span>
+            </a>
+            <button class="share-btn share-link" id="share-link" aria-label="复制链接">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+                <span>复制链接</span>
+            </button>
+        </div>
+
+        <div class="share-qr-modal" id="share-qr-modal">
+            <div class="share-qr-content">
+                <button class="share-qr-close" id="share-qr-close" aria-label="关闭">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                </button>
+                <p class="share-qr-title">微信扫码分享</p>
+                <img id="share-qr-img" src="" alt="二维码">
+                <p class="share-qr-tip">打开微信扫一扫，分享给好友</p>
+            </div>
+        </div>
+
+        
+        <section class="related-posts" aria-labelledby="related-posts-title">
+            <div class="related-posts-header">
+                <span class="related-posts-kicker">Related</span>
+                <h2 id="related-posts-title">推荐阅读</h2>
+            </div>
+            <div class="related-posts-grid">
+                
+                <article class="related-post-card">
+                    <time datetime="2026-12-08T00:00:00.000Z">2026-12-08</time>
+                    <h3><a href="/2026/12/08/ai-daily-2026-12-08/">【AI 日报】万斯发声：黄仁勋听证凸显出口管制漏洞，英伟达Mellanox秘密协议曝光</a></h3>
+                    
+                    
+                    <p>🔦 今日速览 美国副总统万斯12月7日表态称黄仁勋国会听证&#34;表明国会应加强出口管制&#34;，同日CBS曝光英伟达2020年收购Mellanox时与中方签署的秘密非公开条款——该...</p>
+                    
+                </article>
+                
+                <article class="related-post-card">
+                    <time datetime="2026-12-07T00:00:00.000Z">2026-12-07</time>
+                    <h3><a href="/2026/12/07/ai-daily-2026-12-07/">【AI 日报】英伟达出货合规风波延烧：台厂否认停供，商务部长17日被参院问训</a></h3>
+                    
+                    
+                    <p>🔦 今日速览 英伟达&#34;暂停AI服务器出货&#34;传闻升级为罗生门：华硕、仁宝12月6日双双公告否认，但已核准订单恐需重跑超8周合规审查。同日美国司法部长布兰奇公开表态&#34;无证据表...</p>
+                    
+                </article>
+                
+                <article class="related-post-card">
+                    <time datetime="2026-12-06T00:00:00.000Z">2026-12-06</time>
+                    <h3><a href="/2026/12/06/ai-daily-2026-12-06/">【AI 日报】OpenAI与Anthropic联署确认：AI发现互联网加密数学弱点，后量子迁移提前至2027上半年</a></h3>
+                    
+                    
+                    <p>🔦 今日速览 OpenAI与Anthropic 12月5日（美东）罕见联署，首次承认两家就是NSA公告中&#34;发现加密威胁&#34;的前沿实验室——弱点在互联网加密依赖的基础数学层，...</p>
+                    
+                </article>
+                
+                <article class="related-post-card">
+                    <time datetime="2026-12-05T00:00:00.000Z">2026-12-05</time>
+                    <h3><a href="/2026/12/05/ai-daily-2026-12-05/">【AI 日报】OpenAI年化收入停在500亿美元，英伟达10-Q逾期不交引发AI股重挫</a></h3>
+                    
+                    
+                    <p>🔦 今日速览《华尔街日报》曝OpenAI年化收入自9月起停在约500亿美元、较内部目标低近20%，叠加英伟达未按时提交10-Q季报，周五美股AI板块重挫：英伟达跌近8%、...</p>
+                    
+                </article>
+                
+            </div>
+        </section>
+        
+
+        <nav class="post-nav">
+            <div class="post-nav-inner">
+                
+                
+                <a href="/2026/12/08/ai-daily-2026-12-08/" class="post-nav-link post-nav-next">
+                    <span class="nav-dir">下一篇 →</span>
+                    <span class="nav-title">【AI 日报】万斯发声：黄仁勋听证凸显出口管制漏洞，英伟达Mellanox秘密协议曝光</span>
+                </a>
+                
+            </div>
+        </nav>
+    </div>
+
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+    </button>
+</article>
+
+<script>
+(function() {
+    // Reading progress
+    const progressBar = document.getElementById('reading-progress');
+    if (progressBar) {
+        window.addEventListener('scroll', function() {
+            const scrollTop = window.scrollY || document.documentElement.scrollTop;
+            const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+            progressBar.style.width = progress + '%';
+        });
+    }
+
+    // Back to top
+    const backToTop = document.getElementById('back-to-top');
+    if (backToTop) {
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 400) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+        backToTop.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    }
+
+    // Share buttons
+    var pageUrl = encodeURIComponent(location.href);
+    var pageTitle = encodeURIComponent(document.title);
+
+    var weiboBtn = document.getElementById('share-weibo');
+    if (weiboBtn) {
+        weiboBtn.href = 'https://service.weibo.com/share/share.php?url=' + pageUrl + '&title=' + pageTitle;
+    }
+
+    var wechatBtn = document.getElementById('share-wechat');
+    var qrModal = document.getElementById('share-qr-modal');
+    var qrClose = document.getElementById('share-qr-close');
+    var qrImg = document.getElementById('share-qr-img');
+    if (wechatBtn && qrModal && qrImg) {
+        wechatBtn.addEventListener('click', function() {
+            qrImg.src = 'https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=' + encodeURIComponent(location.href);
+            qrModal.classList.add('active');
+        });
+        qrClose.addEventListener('click', function() {
+            qrModal.classList.remove('active');
+        });
+        qrModal.addEventListener('click', function(e) {
+            if (e.target === qrModal) qrModal.classList.remove('active');
+        });
+    }
+
+    var linkBtn = document.getElementById('share-link');
+    if (linkBtn) {
+        linkBtn.addEventListener('click', function() {
+            navigator.clipboard.writeText(location.href).then(function() {
+                var span = linkBtn.querySelector('span');
+                var orig = span.textContent;
+                span.textContent = '已复制';
+                linkBtn.classList.add('copied');
+                setTimeout(function() {
+                    span.textContent = orig;
+                    linkBtn.classList.remove('copied');
+                }, 2000);
+            });
+        });
+    }
+
+    // TOC generation & highlight
+    const content = document.getElementById('post-content');
+    const tocNav = document.getElementById('toc-nav');
+
+    // Label-pill: 给"<p><strong>事件简述：</strong>……" 这种段首短标签型 strong 加 class
+    // 仅当：strong 是 p 的首个节点 + 后面紧跟冒号 + strong 内容 ≤ 8 字
+    if (content) {
+        content.querySelectorAll('p > strong:first-child').forEach(function(s) {
+            if (s.previousSibling) return;
+            var next = s.nextSibling;
+            if (!next || next.nodeType !== 3) return;
+            if (!/^\s*[:：]/.test(next.nodeValue)) return;
+            var txt = s.textContent.replace(/\s+/g, '').trim();
+            if (txt.length > 6) return;  // 长标题（如"1. 记忆即护城河"）不药丸化
+            s.classList.add('inline-label');
+        });
+    }
+
+    if (!content || !tocNav) return;
+
+    const mermaidPattern = /^(flowchart|graph|sequenceDiagram|classDiagram|stateDiagram|stateDiagram-v2|erDiagram|gantt|pie|journey|timeline|mindmap|quadrantChart|gitGraph|C4Context)\b/;
+    const mermaidBlocks = Array.prototype.slice.call(content.querySelectorAll('pre > code.language-mermaid, pre > code.lang-mermaid, pre > code.mermaid'));
+    content.querySelectorAll('figure.highlight.plaintext, figure.highlight.text').forEach(function(figure) {
+        var codePre = figure.querySelector('td.code pre');
+        if (!codePre) return;
+        var source = Array.prototype.map.call(codePre.querySelectorAll('.line'), function(line) {
+            return line.textContent;
+        }).join('\n').trim();
+        if (mermaidPattern.test(source)) {
+            mermaidBlocks.push({ textContent: source, parentNode: figure.parentNode, replaceTarget: figure });
+        }
+    });
+
+    if (mermaidBlocks.length) {
+        mermaidBlocks.forEach(function(code, i) {
+            var diagram = document.createElement('div');
+            diagram.className = 'mermaid';
+            diagram.textContent = code.textContent;
+            diagram.id = 'mermaid-diagram-' + i;
+            (code.replaceTarget || code.parentNode).replaceWith(diagram);
+        });
+
+        var script = document.createElement('script');
+        script.src = '/js/vendor/mermaid.min.js?v=1';
+        script.onload = function() {
+            mermaid.initialize({
+                startOnLoad: false,
+                securityLevel: 'strict',
+                theme: document.documentElement.dataset.theme === 'dark' ? 'dark' : 'default'
+            });
+            mermaid.run({ querySelector: '.mermaid' }).catch(function(err) {
+                console.error('Mermaid render failed:', err);
+            });
+        };
+        document.head.appendChild(script);
+    }
+
+    const headings = content.querySelectorAll('h2, h3, h4');
+    if (headings.length < 2) {
+        document.getElementById('toc-sidebar').style.display = 'none';
+        return;
+    }
+
+    const tocItems = [];
+    headings.forEach(function(h, i) {
+        if (!h.id) h.id = 'toc-h-' + i;
+        var a = document.createElement('a');
+        a.href = '#' + h.id;
+        a.textContent = h.textContent;
+        a.className = 'toc-link toc-' + h.tagName.toLowerCase();
+        a.dataset.target = h.id;
+        a.addEventListener('click', function(e) {
+            e.preventDefault();
+            document.getElementById(h.id).scrollIntoView({ behavior: 'smooth', block: 'start' });
+            history.replaceState(null, null, '#' + h.id);
+        });
+        tocNav.appendChild(a);
+        tocItems.push({ el: a, target: h });
+    });
+
+    // Highlight current heading
+    var currentActive = null;
+    function updateActive() {
+        var scrollPos = window.scrollY + 120;
+        var active = null;
+        for (var i = tocItems.length - 1; i >= 0; i--) {
+            if (tocItems[i].target.offsetTop <= scrollPos) {
+                active = tocItems[i].el;
+                break;
+            }
+        }
+        if (!active && tocItems.length) active = tocItems[0].el;
+        if (currentActive === active) return;
+        if (currentActive) currentActive.classList.remove('active');
+        if (active) active.classList.add('active');
+        currentActive = active;
+    }
+    window.addEventListener('scroll', updateActive, { passive: true });
+    updateActive();
+})();
+</script>
+
+    </main>
+    
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-stats" aria-label="Site statistics">
+            <span class="footer-stat">
+                <span class="footer-stat-label">访问量</span>
+                <strong id="busuanzi_value_site_pv">--</strong>
+            </span>
+            <span class="footer-stat">
+                <span class="footer-stat-label">访客</span>
+                <strong id="busuanzi_value_site_uv">--</strong>
+            </span>
+            <span class="footer-stat">
+                <span class="footer-stat-label">文章</span>
+                <strong>174</strong>
+            </span>
+            <span class="footer-stat" title="sitemap.xml 中可索引 URL 数">
+                <span class="footer-stat-label">索引页</span>
+                <strong id="site-index-count">--</strong>
+            </span>
+        </div>
+        <p class="copyright">
+            &copy; 2017 - 2026 
+            Garry Xu
+        </p>
+        <p class="powered">Powered by <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a> & Modern</p>
+    </div>
+</footer>
+<script>
+(function() {
+    var el = document.getElementById('site-index-count');
+    if (!el || !window.fetch) return;
+    fetch('/sitemap.xml', { cache: 'no-store' })
+        .then(function(res) {
+            if (!res.ok) throw new Error('sitemap unavailable');
+            return res.text();
+        })
+        .then(function(xml) {
+            var count = (xml.match(/<url>/g) || []).length;
+            el.textContent = count ? String(count) : '--';
+        })
+        .catch(function() {
+            el.textContent = '--';
+        });
+})();
+</script>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+
+    <script src="/js/theme.js"></script>
+</body>
+</html>
