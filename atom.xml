@@ -11,7 +11,24 @@
   <rights>All rights reserved 2026, Garry Xu</rights>
   <subtitle>Recording Life</subtitle>
   <title>Garry's Blog</title>
-  <updated>2026-12-19T00:09:47.326Z</updated>
+  <updated>2026-12-20T00:11:40.374Z</updated>
+  <entry>
+    <author>
+      <name>Garry Xu</name>
+    </author>
+    <category term="AI日报" scheme="https://garryx.com/categories/AI%E6%97%A5%E6%8A%A5/"/>
+    <category term="AI" scheme="https://garryx.com/tags/AI/"/>
+    <category term="人工智能" scheme="https://garryx.com/tags/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/"/>
+    <category term="日报" scheme="https://garryx.com/tags/%E6%97%A5%E6%8A%A5/"/>
+    <id>https://garryx.com/2026/12/20/ai-daily-2026-12-20/</id>
+    <link href="https://garryx.com/2026/12/20/ai-daily-2026-12-20/"/>
+    <published>2026-12-20T00:00:00.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="今日速览">🔦]]>
+    </summary>
+    <title>【AI 日报】Anthropic收紧Claude研发权限：下一代Opus起禁止预训练研究</title>
+    <updated>2026-12-20T00:11:40.374Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Garry Xu</name>
@@ -343,22 +360,5 @@ Work 模式、把智能体功能并入普通对话。DeepSeek]]>
     </summary>
     <title>【AI 日报】中国电信开源285B模型：8192张昇腾910C全程从零训练</title>
     <updated>2026-11-29T00:56:35.738Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Garry Xu</name>
-    </author>
-    <category term="AI日报" scheme="https://garryx.com/categories/AI%E6%97%A5%E6%8A%A5/"/>
-    <category term="AI" scheme="https://garryx.com/tags/AI/"/>
-    <category term="人工智能" scheme="https://garryx.com/tags/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/"/>
-    <category term="日报" scheme="https://garryx.com/tags/%E6%97%A5%E6%8A%A5/"/>
-    <id>https://garryx.com/2026/11/28/ai-daily-2026-11-28/</id>
-    <link href="https://garryx.com/2026/11/28/ai-daily-2026-11-28/"/>
-    <published>2026-11-28T00:00:00.000Z</published>
-    <summary>
-      <![CDATA[<h2 id="🔦-今日速览"><a href="#🔦-今日速览" class="headerlink" title="🔦 今日速览"></a>🔦]]>
-    </summary>
-    <title>【AI 日报】OpenAI反诉苹果：窃取商业机密并胁迫共同供应商</title>
-    <updated>2026-11-28T00:34:17.165Z</updated>
   </entry>
 </feed>

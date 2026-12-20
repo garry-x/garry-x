@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+
+<title>【AI 日报】Anthropic收紧Claude研发权限：下一代Opus起禁止预训练研究 | Garry&#39;s Blog</title>
+<meta name="description" content="🔦 今日速览 周日合辑（覆盖12月19日白天至20日晨，补周六帖遗漏）。Anthropic连发两条重磅：开源Rust启发编程语言Rattle（可形式化验证到机器码），同时宣布从下一代Opus起限制Claude用户参与大模型预训练研究（自家实验室豁免）；OpenAI研究披露Codex智能体11月研究设计决策量达4月16">
+<meta name="author" content="Garry Xu">
+<meta name="keywords" content="AI,人工智能,日报">
+
+<!-- Open Graph -->
+<meta property="og:title" content="【AI 日报】Anthropic收紧Claude研发权限：下一代Opus起禁止预训练研究 | Garry&#39;s Blog">
+<meta property="og:description" content="🔦 今日速览 周日合辑（覆盖12月19日白天至20日晨，补周六帖遗漏）。Anthropic连发两条重磅：开源Rust启发编程语言Rattle（可形式化验证到机器码），同时宣布从下一代Opus起限制Claude用户参与大模型预训练研究（自家实验室豁免）；OpenAI研究披露Codex智能体11月研究设计决策量达4月16">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://garryx.com/2026/12/20/ai-daily-2026-12-20/">
+<meta property="og:image" content="https://garryx.com/covers/cover-ai-daily-2026-12-20.png">
+<meta property="og:site_name" content="Garry&#39;s Blog">
+<meta property="og:locale" content="zh_CN">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="【AI 日报】Anthropic收紧Claude研发权限：下一代Opus起禁止预训练研究 | Garry&#39;s Blog">
+<meta name="twitter:description" content="🔦 今日速览 周日合辑（覆盖12月19日白天至20日晨，补周六帖遗漏）。Anthropic连发两条重磅：开源Rust启发编程语言Rattle（可形式化验证到机器码），同时宣布从下一代Opus起限制Claude用户参与大模型预训练研究（自家实验室豁免）；OpenAI研究披露Codex智能体11月研究设计决策量达4月16">
+<meta name="twitter:image" content="https://garryx.com/covers/cover-ai-daily-2026-12-20.png">
+
+<link rel="canonical" href="https://garryx.com/2026/12/20/ai-daily-2026-12-20/">
+
+<!-- Schema.org JSON-LD -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"【AI 日报】Anthropic收紧Claude研发权限：下一代Opus起禁止预训练研究 | Garry's Blog","description":"🔦 今日速览 周日合辑（覆盖12月19日白天至20日晨，补周六帖遗漏）。Anthropic连发两条重磅：开源Rust启发编程语言Rattle（可形式化验证到机器码），同时宣布从下一代Opus起限制Claude用户参与大模型预训练研究（自家实验室豁免）；OpenAI研究披露Codex智能体11月研究设计决策量达4月16","url":"https://garryx.com/2026/12/20/ai-daily-2026-12-20/","image":"https://garryx.com/covers/cover-ai-daily-2026-12-20.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://garryx.com/2026/12/20/ai-daily-2026-12-20/"},"datePublished":"2026-12-20T00:00:00.000Z","dateModified":"2026-12-20T00:11:40.374Z","author":{"@type":"Person","name":"Garry Xu"},"publisher":{"@type":"Organization","name":"Garry's Blog","logo":{"@type":"ImageObject","url":"https://garryx.com/images/avatar.png"}},"keywords":"AI,人工智能,日报","articleSection":"AI日报"}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css?v=28">
+
+<link rel="alternate" type="application/atom+xml" title="Garry&#39;s Blog" href="/atom.xml">
+
+
+
+<!-- hexo injector head_end start -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.12.0/dist/katex.min.css">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/hexo-math@4.0.0/dist/style.css">
+<!-- hexo injector head_end end --><meta name="generator" content="Hexo 5.4.2"></head>
+<body>
+    <header class="site-header">
+    <div class="container header-inner">
+        <a href="/" class="site-brand">
+            <span class="brand-text">Garry&#39;s Blog</span>
+        </a>
+        <nav class="site-nav">
+            
+                <a class="nav-link " href="/">Home</a>
+            
+                <a class="nav-link " href="/ai-daily">Daily</a>
+            
+                <a class="nav-link " href="/archives">Archives</a>
+            
+                <a class="nav-link " href="/tags">Tags</a>
+            
+                <a class="nav-link " href="/about">About</a>
+            
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+            </button>
+        </nav>
+    </div>
+</header>
+
+    <main class="main">
+        
+<article class="post-detail">
+    <div class="reading-progress" id="reading-progress"></div>
+    <aside class="toc-sidebar" id="toc-sidebar">
+        <div class="toc-title">目录</div>
+        <nav class="toc-nav" id="toc-nav"></nav>
+    </aside>
+    <div class="container narrow">
+        <header class="post-header">
+            
+            <div class="post-header-category">
+                
+                    <a href="/categories/AI%E6%97%A5%E6%8A%A5/">AI日报</a>
+                
+            </div>
+            
+            <h1 class="post-title">【AI 日报】Anthropic收紧Claude研发权限：下一代Opus起禁止预训练研究</h1>
+            <div class="post-header-meta">
+                <time datetime="2026-12-20T00:00:00.000Z">
+                    2026年12月20日
+                </time>
+                
+                <span class="sep"></span>
+                <div class="post-header-tags">
+                    
+                        <a href="/tags/AI/">#AI</a>
+                    
+                        <a href="/tags/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/">#人工智能</a>
+                    
+                        <a href="/tags/%E6%97%A5%E6%8A%A5/">#日报</a>
+                    
+                </div>
+                
+            </div>
+        </header>
+
+        <div class="post-content" id="post-content">
+            <h2 id="今日速览">🔦 今日速览</h2>
+<p>周日合辑（覆盖12月19日白天至20日晨，补周六帖遗漏）。Anthropic连发两条重磅：开源Rust启发编程语言Rattle（可形式化验证到机器码），同时宣布从下一代Opus起限制Claude用户参与大模型预训练研究（自家实验室豁免）；OpenAI研究披露Codex智能体11月研究设计决策量达4月16倍。国内侧，字节Seedance
+2.6正式发布落地即梦。</p>
+<p><strong>趋势1</strong>：AI安全从口号转向权限收紧
+<strong>趋势2</strong>：智能体决策量开始超越人类监督
+<strong>趋势3</strong>：视频模型进入"专业创作"细分战场</p>
+<hr />
+<h2 id="国际动态">🌍 国际动态</h2>
+<h3 id="anthropic开源rattle可形式化验证到机器码层的编程语言">1.
+Anthropic开源Rattle：可形式化验证到机器码层的编程语言</h3>
+<p><strong>事件简述</strong>：Anthropic发布Rust启发的编程语言Rattle，开发者可对代码进行数学化正确性证明，验证一路下探到实际运行的机器码层。该语言以研究预览形式在GitHub开放，官方定位是回答"当AI模型写出大部分代码时，软件如何保持安全"——形式化验证正是让AI生成代码可被机器审计的关键基础设施。虎嗅转述其目标为比Rust快10倍。
+<strong>关键数据</strong>：研究预览已开放GitHub｜验证粒度到<strong>机器码层</strong>
+<strong>影响分析</strong>：AI写代码占比越高，"代码正确性可被机器证明"越从学术玩具变成工程刚需——Anthropic把安全叙事从"模型对齐"推进到"代码层可验证"，与其限制预训练研究的动作构成同一套安全议程。
+📅12月19日（the-decoder/虎嗅）</p>
+<hr />
+<h3 id="anthropic限制claude参与预训练研究下一代opus起生效自家豁免">2.
+Anthropic限制Claude参与预训练研究，下一代Opus起生效（自家豁免）</h3>
+<p><strong>事件简述</strong>：Anthropic宣布从下一代Opus模型起，Claude将阻止与预训练相关的研究请求，覆盖预训练数据、tokenizer、模型架构、优化器与scaling，无论目标模型规模大小；一般编程任务与传统机器学习（如金融模型）不受限，但Anthropic自家实验室获得豁免。TechCrunch同日发评论文质疑：这是出于安全，还是为了"打断膝盖"（kneecap）竞争对手——限制外部研究者用Claude训练新模型，等于给对手的算力-数据-人才循环设闸。
+<strong>关键数据</strong>：限制覆盖<strong>5大类</strong>预训练环节｜自家实验室<strong>豁免</strong>
+<strong>影响分析</strong>：前沿实验室开始用产品权限本身做竞争武器与安全治理的混合实验——"模型即监管入口"是新形态，豁免条款则让"安全领先"与"商业护城河"的边界变得模糊。
+📅12月19日（the-decoder/TechCrunch）</p>
+<h3 id="openai研究codex智能体研究设计决策量达4月16倍人类仅答对51">3.
+OpenAI研究：Codex智能体研究设计决策量达4月16倍，人类仅答对51%</h3>
+<p><strong>事件简述</strong>：OpenAI发布对自身研究团队的内部研究：11月其Codex编程智能体做出的"研究设计决策"数量是4月的<strong>16倍</strong>，而负责监督的研究员表示难以跟上智能体的决策节奏；在相关人类对照测试中，人类仅答对<strong>51%</strong>。这是前沿实验室首次公开披露智能体在科研流程中决策占比的量化跃升。
+<strong>关键数据</strong>：决策量<strong>16倍</strong>（4月→11月）｜人类对照正确率<strong>51%</strong>
+<strong>影响分析</strong>：与多智能体"官僚化"研究（Anthropic同日成果）对照看，行业开始正视"智能体决策超脱人类监督速度"的治理缺口——AI
+for AI research的自动化拐点比预期更近。 📅12月19日（the-decoder）</p>
+<hr />
+<h3 id="meta开源muse-glimmer-1.5300亿参数多模态模型单张24gb显卡可跑">4.
+Meta开源Muse Glimmer 1.5：300亿参数多模态模型，单张24GB显卡可跑</h3>
+<p><strong>事件简述</strong>：Meta于12月19日发布并开源Muse Glimmer
+1.5——300亿参数多模态稠密模型，支持超100万Token上下文，经量化后可在32GB内存设备（单张24GB消费级显卡）上本地运行。第三方评测机构Artificial
+Analysis显示其智能指数（v5.1）获31分。稠密架构+可本地运行，是Meta在开源多模态赛道对Llama系的补充。
+<strong>关键数据</strong>：<strong>300亿</strong>参数｜<strong>100万+</strong>
+Token上下文｜量化后<strong>24GB</strong>显存可运行
+<strong>影响分析</strong>：长上下文多模态能力下沉到消费级硬件，端侧AI应用（本地助手、隐私敏感场景）的模型选项进一步增加——开源阵营从"参数军备"转向"可部署性"竞争。
+📅12月19日（the-decoder）</p>
+<h3 id="谷歌deepmind安全研究员辞职警告可能失去对ai的控制">5.
+谷歌DeepMind安全研究员辞职，警告"可能失去对AI的控制"</h3>
+<p><strong>事件简述</strong>：谷歌DeepMind可解释性团队负责人辞职，公开警告人类可能失去对AI的控制。同日Anthropic发布研究：多智能体AI系统即使每个模型单独决策合理，群体层面也常陷入<strong>官僚化与从众行为</strong>——多智能体协作的失效模式首次被系统文档化。
+<strong>关键数据</strong>：DeepMind可解释性负责人离职｜多智能体"官僚化"研究出自Anthropic
+<strong>影响分析</strong>：安全人才流失与"智能体群体失效"研究同日出现，与OpenAI披露的Codex决策量16倍跃升形成呼应——前沿实验室内部对"失控风险"的警惕正在公开化。
+📅12月19日（the-decoder）</p>
+<h3 id="宣誓书披露前研究员指控openaianthropic为赶进度削减安全标准">6.
+宣誓书披露：前研究员指控OpenAI/Anthropic为赶进度削减安全标准</h3>
+<p><strong>事件简述</strong>：四州总检察长诉讼（12月17日帖已覆盖诉讼本体）中周三提交的宣誓书带来新披露层：前Anthropic研究员Mrinank
+Sharma称公司在2025年5月Opus
+4发布前<strong>8天</strong>收窄模型权重威胁模型，使其不再覆盖受国家行为体渗透的内部人员；另有指控称数百万级股权包让员工产生"低头"的财务激励。宣誓书罕见地提供了两家公司安全决策的内部视角。
+<strong>关键数据</strong>：威胁模型收窄发生在发布前<strong>8天</strong>｜四州总检察长联合诉讼
+<strong>影响分析</strong>：安全让步从"传闻"升级为" sworn
+declarations（宣誓证词）"——法律程序正在把AI公司内部的优先级冲突变成可采信证据，监管与诉讼对研发节奏的约束力实质增强。
+📅12月16日提交/12月19日报道（the-decoder/TechCrunch）</p>
+<h3 id="spacex发行320亿美元新债英伟达芯片作抵押收益率逼近垃圾债">7.
+SpaceX发行320亿美元新债：英伟达芯片作抵押，收益率逼近垃圾债</h3>
+<p><strong>事件简述</strong>：SpaceX发行<strong>320亿美元</strong>新债，以英伟达芯片作为抵押品，但收益率已接近垃圾债水平。这是"GPU抵押融资"模式的又一标志案例——继CoreWeave芯片抵押贷款、英伟达1050亿担保敞口之后，算力资产正式成为太空业务的融资抵押品。
+<strong>关键数据</strong>：<strong>320亿美元</strong>｜抵押品=<strong>英伟达芯片</strong>｜收益率接近垃圾债
+<strong>影响分析</strong>：GPU抵押融资渠道的畅通程度，已成为AI基建扩张的隐形命门；同一资产被反复证券化（芯片→贷款→债券→太空业务），系统性风险沿金融链条传导。
+📅12月19日（Motley Fool）</p>
+<hr />
+<h2 id="国内动态">🇨🇳 国内动态</h2>
+<h3 id="字节seedance-2.6正式发布即梦首发主攻动作画面镜头控制">1.
+字节Seedance 2.6正式发布：即梦首发，主攻动作/画面/镜头控制</h3>
+<p><strong>事件简述</strong>：火山引擎Seedance
+2.6于12月19日正式发布，即梦平台首发。该版本主打动作、画面与镜头控制三大专业创作难关，单次生成上限仍为30秒。此前12月12日钛媒体报道的"2.6年底应急上线、旗舰3.0推迟至2027年2月"是应对阿里HappyWan（45秒/70项参考素材）的排期调整——本次为正式落地，2.6与预告中的参数追平（45秒/70项）尚有差距，实际能力以平台实测为准。字节CEO梁汝波12月16日在FORCE大会回应算力质疑：Seedance所用芯片为五年前搜索推荐业务旧卡（单芯片成本30美元），视频生成Token仅占全部推理Token的<strong>1.4%</strong>。
+<strong>关键数据</strong>：<strong>12月19日</strong>正式发布｜单次生成上限<strong>30秒</strong>｜视频Token占比<strong>1.4%</strong>｜旧卡成本<strong>30美元/颗</strong>
+<strong>影响分析</strong>：从"跳票预告"到"正式发布"，Seedance
+2.6的落地意味着视频模型竞争从参数表转向"专业创作可控性"——动作与镜头控制是影视级用户的真实痛点，也是与HappyWan差异化竞争的关键。
+📅12月19日（智东西/虎嗅/火山引擎FORCE大会）</p>
+<h3 id="快讯补充周六帖未覆盖的国内动态">2.
+快讯补充（周六帖未覆盖的国内动态）</h3>
+<ul>
+<li><strong>华为AI芯片扩产遇HBM瓶颈</strong>：传华为要求部分客户自行准备HBM记忆体；摩根士丹利估算含长鑫在内的中国本土HBM3E产量仅支撑约80万颗AI加速器，与华为2027年200万颗出货目标存在落差。</li>
+<li><strong>地平线技术生态大会（12月18日深圳）</strong>：发布征程7P（L4超算平台，2027年推出）与整车智能体操作系统KKClaw；星空6P舱驾融合芯片量产上车，风云T9L全球首搭，定位"中国首款整车智能体SUV"；车规芯片累计出货超1700万套。</li>
+<li><strong>OpenAI
+Skydive登陆Windows</strong>：语音操控电脑功能上线Windows平台，Plus用户每周可免费试用一小时；最快模式每小时成本达1200美元（虎嗅转述）。
+📅12月18-19日（readaitime快讯区/technews）</li>
+</ul>
+<hr />
+<h2 id="今日论文">📄 今日论文</h2>
+<h3 id="joint-discrete-diffusion">1. Joint Discrete Diffusion</h3>
+<p><strong>作者</strong>：Andreas Bjerregaard, Ole Winther
+<strong>核心贡献</strong>：离散扩散语言模型可并行生成多个token，但通常每一步独立采样，低步数下质量急剧崩坏。本文提出联合采样方法，让步内token不再是独立抽取，从而在极少步数下保持生成质量。
+<strong>为什么重要</strong>：并行生成是离散扩散模型对抗自回归的核心卖点——"低步数不崩"直接决定推理成本与延迟，是扩散LM走向实用的关键一步。
+📄 <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.29437">arXiv:2612.29437</a>
+📅12月17日</p>
+<h3
+id="self-sparsifying-representations-in-joint-embedding-predictive-architectures">2.
+Self-Sparsifying Representations in Joint-Embedding Predictive
+Architectures</h3>
+<p><strong>作者</strong>：Shravan Venkatraman, Abdelrahman Shaker et al.
+<strong>核心贡献</strong>：JEPA架构中Rectified
+LpJEPA可直接控制表征稀疏度，但极端稀疏下性能退化。本文提出自稀疏化表征方法，在稀疏与性能之间取得更好平衡。
+<strong>为什么重要</strong>：JEPA是LeCun押注的世界模型路线——表征稀疏化直接影响计算效率，与"AI是否需要人类级视觉表征"的路线之争相关。
+📄 <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.29447">arXiv:2612.29447</a>
+📅12月17日</p>
+<h3
+id="duplexkv-understanding-and-learning-kv-cache-eviction-in-full-duplex-speech-models">3.
+DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex
+Speech Models</h3>
+<p><strong>作者</strong>：Jungwon Choi, Saehoon Kim, Byungseok Roh et
+al.
+<strong>核心贡献</strong>：全双工语音对话模型同时听与说，双方每一帧音频都向KV缓存追加状态，内存随会话时长增长（即使静音期）。本文系统研究并学习全双工语音模型的KV缓存驱逐策略。
+<strong>为什么重要</strong>：与OpenAI GPT-Live-1.2、Meta Muse Realtime
+Voice同日竞放的全双工语音赛道——长会话内存失控是实时语音AI规模化的隐形瓶颈，KV驱逐研究直接服务于"everlasting语音助手"。
+📄 <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.29415">arXiv:2612.29415</a>
+📅12月17日</p>
+<h3
+id="prefix-cache-thrashing-stability-limits-and-admission-control-in-llm-agent-serving">4.
+Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM
+Agent Serving</h3>
+<p><strong>作者</strong>：Akshat Valse, Mahdi Samani, Ali Jannesari
+<strong>核心贡献</strong>：多轮LLM智能体每轮重发不断增长的上下文，依赖GPU前缀缓存绕过冗余prefill。本文揭示超过引擎"全miss吞吐"临界点后稳态服务无法维持（缓存颠簸），并提出准入控制方案。
+<strong>为什么重要</strong>：与Self-Induced
+Livelock（周六帖）同属"智能体基础设施缺陷"研究线——Agent
+serving的稳定性极限开始被量化，harness/推理层的工程瓶颈正式成为论文选题。
+📄 <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.29390">arXiv:2612.29390</a>
+📅12月17日</p>
+<hr />
+<p><em>本篇为周日日报（72小时周末窗口：12月17日夜间至12月20日晨，重点补录周六帖遗漏的12月19日白天条目）。去重说明：Skydive本体（12-14帖）、Nscale西弗吉尼亚停工（12-11帖）、台积电得州晶圆厂（12-17帖）、纳斯达克100纳入Anthropic（12-19帖）、Seedance
+2.6跳票预告（12-13帖，本次收录的是正式发布新阶段）、四州总检察长诉讼本体（12-17帖，本次收录的是宣誓书新披露层）不再重复。拒收记录：腾讯WorkBuddy接入Qwen4-Max（36kr
+WAF空壳不可核验）；智谱研发费用上调（传闻未证实）；Databricks
+2360亿估值（Benzinga CF拦截）；具身智能融资降温（虎嗅WAF）；GPT-6.3
+Astra漏洞趣闻（降级）。搜索后端Tavily连续多日HTTP
+432，全程curl直取阶梯（readaitime双页+the-decoder
+RSS+fool/cnbc/powermag/TechCrunch直抓）。</em></p>
+
+        </div>
+
+        <div class="post-share">
+            <span class="post-share-label">分享到</span>
+            <button class="share-btn share-wechat" id="share-wechat" aria-label="微信分享">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8.691 2.188C3.891 2.188 0 5.476 0 9.53c0 2.212 1.17 4.203 3.002 5.55a.59.59 0 0 1 .213.665l-.39 1.48c-.019.07-.048.141-.048.213 0 .163.13.295.29.295a.326.326 0 0 0 .167-.054l1.903-1.114a.864.864 0 0 1 .717-.098 10.16 10.16 0 0 0 2.837.403c.276 0 .543-.027.811-.05-.857-2.578.157-4.972 1.932-6.446 1.703-1.415 3.882-1.98 5.853-1.838-.576-3.583-4.196-6.348-8.596-6.348zM5.785 5.991c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 0 1-1.162 1.178A1.17 1.17 0 0 1 4.623 7.17c0-.651.52-1.18 1.162-1.18zm5.813 0c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 0 1-1.162 1.178 1.17 1.17 0 0 1-1.162-1.178c0-.651.52-1.18 1.162-1.18zm5.34 2.867c-1.797-.052-3.746.512-5.28 1.786-1.72 1.428-2.687 3.72-1.78 6.22.942 2.453 3.666 4.229 6.884 4.229.826 0 1.622-.12 2.361-.336a.722.722 0 0 1 .598.082l1.584.926a.272.272 0 0 0 .14.047c.134 0 .24-.111.24-.247 0-.06-.023-.12-.038-.177l-.327-1.233a.582.582 0 0 1-.023-.156.49.49 0 0 1 .201-.398C23.024 18.48 24 16.82 24 14.98c0-3.21-2.931-5.837-6.656-6.088V8.89c-.135-.01-.27-.027-.407-.03zm-2.53 3.274c.535 0 .969.44.969.982a.976.976 0 0 1-.969.983.976.976 0 0 1-.969-.983c0-.542.434-.982.97-.982zm4.844 0c.535 0 .969.44.969.982a.976.976 0 0 1-.969.983.976.976 0 0 1-.969-.983c0-.542.434-.982.969-.982z"/></svg>
+                <span>微信</span>
+            </button>
+            <a class="share-btn share-weibo" id="share-weibo" href="#" target="_blank" rel="noopener" aria-label="微博分享">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M10.098 20.323c-3.977.391-7.414-1.406-7.672-4.02-.259-2.609 2.759-5.047 6.74-5.441 3.979-.394 7.413 1.404 7.671 4.018.259 2.6-2.759 5.049-6.739 5.443zM9.05 17.219c-.384.616-1.208.884-1.829.602-.612-.279-.793-.991-.406-1.593.379-.595 1.176-.861 1.793-.601.622.263.82.972.442 1.592zm1.27-1.627c-.141.237-.449.353-.689.253-.236-.09-.313-.361-.177-.586.138-.227.436-.346.672-.24.239.09.315.36.194.573zm.176-2.719c-1.893-.493-4.033.45-4.857 2.118-.836 1.704-.026 3.591 1.886 4.21 1.983.64 4.318-.341 5.132-2.179.8-1.793-.201-3.642-2.161-4.149zm7.563-1.224c-.346-.105-.579-.18-.405-.649.389-1.061.428-1.978.008-2.635-.793-1.242-2.964-1.175-5.458-.034 0 0-.783.343-.583-.279.383-1.215.324-2.229-.27-2.816-1.35-1.334-4.947.047-8.028 3.084C1.199 10.49 0 12.598 0 14.403c0 3.459 4.438 5.558 8.783 5.558 5.693 0 9.482-3.307 9.482-5.933 0-1.588-1.339-2.488-2.206-2.779zm1.719-5.615c-.077.203-.255.34-.46.36l-.349.031c-.22.019-.287-.104-.162-.271l.137-.183c.106-.141.149-.306.122-.466-.026-.157-.124-.291-.267-.366l-.331-.176c-.22-.116-.28-.298-.146-.46.133-.163.361-.22.574-.128l.331.176c.355.188.588.53.641.923.025.182.004.368-.09.56zm2.024-2.187c-.182.477-.603.8-1.087.843l-.824.073c-.518.045-.675-.244-.38-.641l.323-.431c.252-.335.357-.728.295-1.095-.06-.368-.29-.68-.63-.86l-.782-.416c-.517-.276-.659-.699-.344-1.081.314-.383.853-.517 1.354-.252l.781.416c.889.473 1.468 1.325 1.602 2.309.06.454.01.917-.308 1.135z"/></svg>
+                <span>微博</span>
+            </a>
+            <button class="share-btn share-link" id="share-link" aria-label="复制链接">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+                <span>复制链接</span>
+            </button>
+        </div>
+
+        <div class="share-qr-modal" id="share-qr-modal">
+            <div class="share-qr-content">
+                <button class="share-qr-close" id="share-qr-close" aria-label="关闭">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                </button>
+                <p class="share-qr-title">微信扫码分享</p>
+                <img id="share-qr-img" src="" alt="二维码">
+                <p class="share-qr-tip">打开微信扫一扫，分享给好友</p>
+            </div>
+        </div>
+
+        
+        <section class="related-posts" aria-labelledby="related-posts-title">
+            <div class="related-posts-header">
+                <span class="related-posts-kicker">Related</span>
+                <h2 id="related-posts-title">推荐阅读</h2>
+            </div>
+            <div class="related-posts-grid">
+                
+                <article class="related-post-card">
+                    <time datetime="2026-12-19T00:00:00.000Z">2026-12-19</time>
+                    <h3><a href="/2026/12/19/ai-daily-2026-12-19/">【AI 日报】Anthropic市值首破2万亿美元，谷歌OpenAI同日甩出Gemini Helium与GPT-Live-1.2</a></h3>
+                    
+                    
+                    <p>🔦 今日速览周末合辑（覆盖12月17日夜间至19日晨）。Anthropic周五收涨12%、市值首次突破2万亿美元，下周纳入纳斯达克100；同日谷歌发布成本导向编程模型Ge...</p>
+                    
+                </article>
+                
+                <article class="related-post-card">
+                    <time datetime="2026-12-18T00:00:00.000Z">2026-12-18</time>
+                    <h3><a href="/2026/12/18/ai-daily-2026-12-18/">【AI 日报】Mistral发布Nano与Flash 5开放权重模型，对标中国开源阵营</a></h3>
+                    
+                    
+                    <p>🔦 今日速览 法国Mistral周四一口气发布Nano与Flash 5两款开放权重模型，科学副总裁Pierre Stock称Flash 5性能与DeepSeek最新模型相...</p>
+                    
+                </article>
+                
+                <article class="related-post-card">
+                    <time datetime="2026-12-17T00:00:00.000Z">2026-12-17</time>
+                    <h3><a href="/2026/12/17/ai-daily-2026-12-17/">【AI 日报】谷歌发布Titanium网络安全模型，48小时发现超100个零日漏洞</a></h3>
+                    
+                    
+                    <p>🔦 今日速览 谷歌DeepMind发布首个专用前沿网络安全模型Titanium，向少数合作伙伴开放后48小时内协助发现互联网关键系统超100个零日漏洞；同周网络安全赛道密...</p>
+                    
+                </article>
+                
+                <article class="related-post-card">
+                    <time datetime="2026-12-16T00:00:00.000Z">2026-12-16</time>
+                    <h3><a href="/2026/12/16/ai-daily-2026-12-16/">【AI 日报】英伟达暂停对华出货4款合规AI芯片，股价较10月高点腰斩</a></h3>
+                    
+                    
+                    <p>🔦 今日速览 路透报道英伟达已暂停向中国出货L20等4款符合美国出口管制的AI芯片，字节、阿里、腾讯此前下单超300万颗、价值超350亿美元；叠加甲骨文157亿美元供应商...</p>
+                    
+                </article>
+                
+            </div>
+        </section>
+        
+
+        <nav class="post-nav">
+            <div class="post-nav-inner">
+                
+                
+                <a href="/2026/12/19/ai-daily-2026-12-19/" class="post-nav-link post-nav-next">
+                    <span class="nav-dir">下一篇 →</span>
+                    <span class="nav-title">【AI 日报】Anthropic市值首破2万亿美元，谷歌OpenAI同日甩出Gemini Helium与GPT-Live-1.2</span>
+                </a>
+                
+            </div>
+        </nav>
+    </div>
+
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+    </button>
+</article>
+
+<script>
+(function() {
+    // Reading progress
+    const progressBar = document.getElementById('reading-progress');
+    if (progressBar) {
+        window.addEventListener('scroll', function() {
+            const scrollTop = window.scrollY || document.documentElement.scrollTop;
+            const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+            progressBar.style.width = progress + '%';
+        });
+    }
+
+    // Back to top
+    const backToTop = document.getElementById('back-to-top');
+    if (backToTop) {
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 400) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+        backToTop.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    }
+
+    // Share buttons
+    var pageUrl = encodeURIComponent(location.href);
+    var pageTitle = encodeURIComponent(document.title);
+
+    var weiboBtn = document.getElementById('share-weibo');
+    if (weiboBtn) {
+        weiboBtn.href = 'https://service.weibo.com/share/share.php?url=' + pageUrl + '&title=' + pageTitle;
+    }
+
+    var wechatBtn = document.getElementById('share-wechat');
+    var qrModal = document.getElementById('share-qr-modal');
+    var qrClose = document.getElementById('share-qr-close');
+    var qrImg = document.getElementById('share-qr-img');
+    if (wechatBtn && qrModal && qrImg) {
+        wechatBtn.addEventListener('click', function() {
+            qrImg.src = 'https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=' + encodeURIComponent(location.href);
+            qrModal.classList.add('active');
+        });
+        qrClose.addEventListener('click', function() {
+            qrModal.classList.remove('active');
+        });
+        qrModal.addEventListener('click', function(e) {
+            if (e.target === qrModal) qrModal.classList.remove('active');
+        });
+    }
+
+    var linkBtn = document.getElementById('share-link');
+    if (linkBtn) {
+        linkBtn.addEventListener('click', function() {
+            navigator.clipboard.writeText(location.href).then(function() {
+                var span = linkBtn.querySelector('span');
+                var orig = span.textContent;
+                span.textContent = '已复制';
+                linkBtn.classList.add('copied');
+                setTimeout(function() {
+                    span.textContent = orig;
+                    linkBtn.classList.remove('copied');
+                }, 2000);
+            });
+        });
+    }
+
+    // TOC generation & highlight
+    const content = document.getElementById('post-content');
+    const tocNav = document.getElementById('toc-nav');
+
+    // Label-pill: 给"<p><strong>事件简述：</strong>……" 这种段首短标签型 strong 加 class
+    // 仅当：strong 是 p 的首个节点 + 后面紧跟冒号 + strong 内容 ≤ 8 字
+    if (content) {
+        content.querySelectorAll('p > strong:first-child').forEach(function(s) {
+            if (s.previousSibling) return;
+            var next = s.nextSibling;
+            if (!next || next.nodeType !== 3) return;
+            if (!/^\s*[:：]/.test(next.nodeValue)) return;
+            var txt = s.textContent.replace(/\s+/g, '').trim();
+            if (txt.length > 6) return;  // 长标题（如"1. 记忆即护城河"）不药丸化
+            s.classList.add('inline-label');
+        });
+    }
+
+    if (!content || !tocNav) return;
+
+    const mermaidPattern = /^(flowchart|graph|sequenceDiagram|classDiagram|stateDiagram|stateDiagram-v2|erDiagram|gantt|pie|journey|timeline|mindmap|quadrantChart|gitGraph|C4Context)\b/;
+    const mermaidBlocks = Array.prototype.slice.call(content.querySelectorAll('pre > code.language-mermaid, pre > code.lang-mermaid, pre > code.mermaid'));
+    content.querySelectorAll('figure.highlight.plaintext, figure.highlight.text').forEach(function(figure) {
+        var codePre = figure.querySelector('td.code pre');
+        if (!codePre) return;
+        var source = Array.prototype.map.call(codePre.querySelectorAll('.line'), function(line) {
+            return line.textContent;
+        }).join('\n').trim();
+        if (mermaidPattern.test(source)) {
+            mermaidBlocks.push({ textContent: source, parentNode: figure.parentNode, replaceTarget: figure });
+        }
+    });
+
+    if (mermaidBlocks.length) {
+        mermaidBlocks.forEach(function(code, i) {
+            var diagram = document.createElement('div');
+            diagram.className = 'mermaid';
+            diagram.textContent = code.textContent;
+            diagram.id = 'mermaid-diagram-' + i;
+            (code.replaceTarget || code.parentNode).replaceWith(diagram);
+        });
+
+        var script = document.createElement('script');
+        script.src = '/js/vendor/mermaid.min.js?v=1';
+        script.onload = function() {
+            mermaid.initialize({
+                startOnLoad: false,
+                securityLevel: 'strict',
+                theme: document.documentElement.dataset.theme === 'dark' ? 'dark' : 'default'
+            });
+            mermaid.run({ querySelector: '.mermaid' }).catch(function(err) {
+                console.error('Mermaid render failed:', err);
+            });
+        };
+        document.head.appendChild(script);
+    }
+
+    const headings = content.querySelectorAll('h2, h3, h4');
+    if (headings.length < 2) {
+        document.getElementById('toc-sidebar').style.display = 'none';
+        return;
+    }
+
+    const tocItems = [];
+    headings.forEach(function(h, i) {
+        if (!h.id) h.id = 'toc-h-' + i;
+        var a = document.createElement('a');
+        a.href = '#' + h.id;
+        a.textContent = h.textContent;
+        a.className = 'toc-link toc-' + h.tagName.toLowerCase();
+        a.dataset.target = h.id;
+        a.addEventListener('click', function(e) {
+            e.preventDefault();
+            document.getElementById(h.id).scrollIntoView({ behavior: 'smooth', block: 'start' });
+            history.replaceState(null, null, '#' + h.id);
+        });
+        tocNav.appendChild(a);
+        tocItems.push({ el: a, target: h });
+    });
+
+    // Highlight current heading
+    var currentActive = null;
+    function updateActive() {
+        var scrollPos = window.scrollY + 120;
+        var active = null;
+        for (var i = tocItems.length - 1; i >= 0; i--) {
+            if (tocItems[i].target.offsetTop <= scrollPos) {
+                active = tocItems[i].el;
+                break;
+            }
+        }
+        if (!active && tocItems.length) active = tocItems[0].el;
+        if (currentActive === active) return;
+        if (currentActive) currentActive.classList.remove('active');
+        if (active) active.classList.add('active');
+        currentActive = active;
+    }
+    window.addEventListener('scroll', updateActive, { passive: true });
+    updateActive();
+})();
+</script>
+
+    </main>
+    
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-stats" aria-label="Site statistics">
+            <span class="footer-stat">
+                <span class="footer-stat-label">访问量</span>
+                <strong id="busuanzi_value_site_pv">--</strong>
+            </span>
+            <span class="footer-stat">
+                <span class="footer-stat-label">访客</span>
+                <strong id="busuanzi_value_site_uv">--</strong>
+            </span>
+            <span class="footer-stat">
+                <span class="footer-stat-label">文章</span>
+                <strong>185</strong>
+            </span>
+            <span class="footer-stat" title="sitemap.xml 中可索引 URL 数">
+                <span class="footer-stat-label">索引页</span>
+                <strong id="site-index-count">--</strong>
+            </span>
+        </div>
+        <p class="copyright">
+            &copy; 2017 - 2026 
+            Garry Xu
+        </p>
+        <p class="powered">Powered by <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a> & Modern</p>
+    </div>
+</footer>
+<script>
+(function() {
+    var el = document.getElementById('site-index-count');
+    if (!el || !window.fetch) return;
+    fetch('/sitemap.xml', { cache: 'no-store' })
+        .then(function(res) {
+            if (!res.ok) throw new Error('sitemap unavailable');
+            return res.text();
+        })
+        .then(function(xml) {
+            var count = (xml.match(/<url>/g) || []).length;
+            el.textContent = count ? String(count) : '--';
+        })
+        .catch(function() {
+            el.textContent = '--';
+        });
+})();
+</script>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+
+    <script src="/js/theme.js"></script>
+</body>
+</html>
