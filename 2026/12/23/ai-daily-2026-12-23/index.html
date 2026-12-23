@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+
+<title>【AI 日报】Anthropic：AI智能体已承担约半数研究工作 | Garry&#39;s Blog</title>
+<meta name="description" content="🔦 今日速览 周三速报（覆盖12月22日白天至23日晨）。FT独家披露Anthropic内部数据：AI智能体已接手约一半AI研究工作、人均代码产出提升150倍，该实验室预期最早明年夏天出现递归式自我改进并因此放缓下一轮大型训练。同日OpenAI发布专用安全模型GPT6.2 Cyber、Meta开放智能体互联网络Mus">
+<meta name="author" content="Garry Xu">
+<meta name="keywords" content="AI,人工智能,日报">
+
+<!-- Open Graph -->
+<meta property="og:title" content="【AI 日报】Anthropic：AI智能体已承担约半数研究工作 | Garry&#39;s Blog">
+<meta property="og:description" content="🔦 今日速览 周三速报（覆盖12月22日白天至23日晨）。FT独家披露Anthropic内部数据：AI智能体已接手约一半AI研究工作、人均代码产出提升150倍，该实验室预期最早明年夏天出现递归式自我改进并因此放缓下一轮大型训练。同日OpenAI发布专用安全模型GPT6.2 Cyber、Meta开放智能体互联网络Mus">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://garryx.com/2026/12/23/ai-daily-2026-12-23/">
+<meta property="og:image" content="https://garryx.com/covers/cover-ai-daily-2026-12-23.png">
+<meta property="og:site_name" content="Garry&#39;s Blog">
+<meta property="og:locale" content="zh_CN">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="【AI 日报】Anthropic：AI智能体已承担约半数研究工作 | Garry&#39;s Blog">
+<meta name="twitter:description" content="🔦 今日速览 周三速报（覆盖12月22日白天至23日晨）。FT独家披露Anthropic内部数据：AI智能体已接手约一半AI研究工作、人均代码产出提升150倍，该实验室预期最早明年夏天出现递归式自我改进并因此放缓下一轮大型训练。同日OpenAI发布专用安全模型GPT6.2 Cyber、Meta开放智能体互联网络Mus">
+<meta name="twitter:image" content="https://garryx.com/covers/cover-ai-daily-2026-12-23.png">
+
+<link rel="canonical" href="https://garryx.com/2026/12/23/ai-daily-2026-12-23/">
+
+<!-- Schema.org JSON-LD -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"【AI 日报】Anthropic：AI智能体已承担约半数研究工作 | Garry's Blog","description":"🔦 今日速览 周三速报（覆盖12月22日白天至23日晨）。FT独家披露Anthropic内部数据：AI智能体已接手约一半AI研究工作、人均代码产出提升150倍，该实验室预期最早明年夏天出现递归式自我改进并因此放缓下一轮大型训练。同日OpenAI发布专用安全模型GPT6.2 Cyber、Meta开放智能体互联网络Mus","url":"https://garryx.com/2026/12/23/ai-daily-2026-12-23/","image":"https://garryx.com/covers/cover-ai-daily-2026-12-23.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://garryx.com/2026/12/23/ai-daily-2026-12-23/"},"datePublished":"2026-12-23T00:00:00.000Z","dateModified":"2026-12-23T00:34:35.257Z","author":{"@type":"Person","name":"Garry Xu"},"publisher":{"@type":"Organization","name":"Garry's Blog","logo":{"@type":"ImageObject","url":"https://garryx.com/images/avatar.png"}},"keywords":"AI,人工智能,日报","articleSection":"AI日报"}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css?v=28">
+
+<link rel="alternate" type="application/atom+xml" title="Garry&#39;s Blog" href="/atom.xml">
+
+
+
+<!-- hexo injector head_end start -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.12.0/dist/katex.min.css">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/hexo-math@4.0.0/dist/style.css">
+<!-- hexo injector head_end end --><meta name="generator" content="Hexo 5.4.2"></head>
+<body>
+    <header class="site-header">
+    <div class="container header-inner">
+        <a href="/" class="site-brand">
+            <span class="brand-text">Garry&#39;s Blog</span>
+        </a>
+        <nav class="site-nav">
+            
+                <a class="nav-link " href="/">Home</a>
+            
+                <a class="nav-link " href="/ai-daily">Daily</a>
+            
+                <a class="nav-link " href="/archives">Archives</a>
+            
+                <a class="nav-link " href="/tags">Tags</a>
+            
+                <a class="nav-link " href="/about">About</a>
+            
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+            </button>
+        </nav>
+    </div>
+</header>
+
+    <main class="main">
+        
+<article class="post-detail">
+    <div class="reading-progress" id="reading-progress"></div>
+    <aside class="toc-sidebar" id="toc-sidebar">
+        <div class="toc-title">目录</div>
+        <nav class="toc-nav" id="toc-nav"></nav>
+    </aside>
+    <div class="container narrow">
+        <header class="post-header">
+            
+            <div class="post-header-category">
+                
+                    <a href="/categories/AI%E6%97%A5%E6%8A%A5/">AI日报</a>
+                
+            </div>
+            
+            <h1 class="post-title">【AI 日报】Anthropic：AI智能体已承担约半数研究工作</h1>
+            <div class="post-header-meta">
+                <time datetime="2026-12-23T00:00:00.000Z">
+                    2026年12月23日
+                </time>
+                
+                <span class="sep"></span>
+                <div class="post-header-tags">
+                    
+                        <a href="/tags/AI/">#AI</a>
+                    
+                        <a href="/tags/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/">#人工智能</a>
+                    
+                        <a href="/tags/%E6%97%A5%E6%8A%A5/">#日报</a>
+                    
+                </div>
+                
+            </div>
+        </header>
+
+        <div class="post-content" id="post-content">
+            <h2 id="今日速览">🔦 今日速览</h2>
+<p>周三速报（覆盖12月22日白天至23日晨）。FT独家披露Anthropic内部数据：AI智能体已接手约<strong>一半</strong>AI研究工作、人均代码产出提升<strong>150倍</strong>，该实验室预期最早明年夏天出现递归式自我改进并因此放缓下一轮大型训练。同日OpenAI发布专用安全模型GPT-6.2
+Cyber、Meta开放智能体互联网络Muse
+Network、Cognition把Devin送上iPhone。国内，自变量发布首款WALL-B原生服务机器人"椰仔"，月之暗面上线Kimi
+K3.2 Flash。</p>
+<p><strong>趋势1</strong>：AI研发自动化进入数据披露期
+<strong>趋势2</strong>：Agent安全主战场转向生态供应链
+<strong>趋势3</strong>：英伟达遭遇"治理+管制"双重定价</p>
+<hr />
+<h2 id="国际动态">🌍 国际动态</h2>
+<h3
+id="anthropic内部数据首披露ai智能体承担约半数ai研究预期最早明年夏出现自我改进">1.
+Anthropic内部数据首披露：AI智能体承担约半数AI研究，预期最早明年夏出现自我改进</h3>
+<p><strong>事件简述</strong>：据《金融时报》看到并获The
+Decoder证实的内部文件，Anthropic的AI智能体已接管其约<strong>一半</strong>的AI研究实操——涵盖编程、分析与运营环节，员工<strong>人均代码产出提升约150倍</strong>。更关键的是内部预期：Anthropic认为AI最早<strong>明年夏天</strong>就能开始改进自身研发流程（递归式自我改进），并出于
+precaution
+主动<strong>放缓下一轮大型训练</strong>。这是继上周宣布"限制预训练类研究"（12-20/22日本报均已报道）后，Anthropic第一次给出"为什么限速"的量化底牌——自我加速不是哲学辩论，而是其内部仪表盘上的读数。
+<strong>关键数据</strong>：智能体承担<strong>约50%</strong>AI研究｜人均代码产出<strong>150倍</strong>｜RSI预期<strong>最早明年夏</strong>｜主动放缓下一轮大训练
+<strong>影响分析</strong>：与昨日OpenAI"28小时为陌生ASIC写推理代码"的自加速实证互为一对镜像——一家晒速度、一家晒刹车。当"AI研发AI"从论文走进实验室日常，前沿实验室的竞争变量正从模型能力转向"自动化研究管线渗透率+安全护栏"的组合。
+📅12月22日（FT/The Decoder）</p>
+<h3
+id="openai扩展daybreak计划gpt-6.2-cybervibe-hacking自主破解路由器固件">2.
+OpenAI扩展Daybreak计划：GPT-6.2 Cyber"vibe
+hacking"自主破解路由器固件</h3>
+<p><strong>事件简述</strong>：OpenAI周二扩展其Daybreak安全计划，推出专用模型<strong>GPT-6.2
+Cyber</strong>，主打"近乎自主"地发现并修复编译软件与设备固件漏洞。基准测试碾压：在Chrome渲染引擎提权的ExploitBench
+Plus上成功率<strong>82.7%</strong>，Gemini Titanium仅63.5%、Claude
+Mythos
+5.2仅36.5%，且输出token不足Gemini的两成。在启用ASLR、栈金丝雀等常规防护的ExploitGym上，其成功率仅下降<strong>2.9个百分点</strong>（78.3%→75.4%），前代GPT-6
+Cyber同条件暴跌13.7点。内部测试中最扎眼的是"低指导"：只给宽泛目标与攻击面描述，模型自己写虚拟机跑固件、复现漏洞；一次分析
+proprietary
+网络安全设备固件时，自主串联<strong>6个漏洞</strong>（内核+用户态）实现无凭据远程完全控制，OpenAI已按协调披露流程通报厂商。
+<strong>关键数据</strong>：ExploitBench Plus <strong>82.7%</strong> vs
+63.5%/36.5%｜防护开启仅<strong>-2.9pp</strong>｜自主链式利用<strong>6漏洞</strong>｜自写模拟器
+<strong>影响分析</strong>：继谷歌Titanium（12-16帖）之后，"专用网络安全模型"军备竞赛成型——攻防天平正在向"能自己造环境、写exploit、验补丁"的模型一侧倾斜，防御方的窗口期以小时计。
+📅12月22日（The Decoder）</p>
+<h3 id="meta推出muse-network你的智能体能和朋友智能体直接聊天排程">3.
+Meta推出Muse Network：你的智能体能和朋友智能体直接"聊天"排程</h3>
+<p><strong>事件简述</strong>：Meta周二上线<strong>Muse
+Network</strong>，把用户各自的Muse智能体两两互联：Agent之间自动比对日历、传递信息、跟进缺项，替家长协调接送、替朋友定聚餐。架构上刻意去中心化——消息在双方虚拟机之间<strong>端到端加密</strong>直连，不经中央中继（Meta管理连接与吊销、但无解密能力）；针对prompt
+injection，Meta把"读消息"与"发消息"分离，每条外发消息都过<strong>第二个模型安检</strong>，用户可实时旁观、插话改指令、随时掐断。功能将进入WhatsApp，邀请仅限Facebook好友或Instagram互关对象；同日发布的小应用Spaces支持多人协作。
+<strong>关键数据</strong>：VM到VM<strong>端到端加密</strong>直连｜外发消息<strong>100%过第二模型</strong>｜即将进<strong>WhatsApp</strong>
+<strong>影响分析</strong>：Agent-to-Agent协作从论文走进10亿级消费产品，"个人智能体的互联网"提前开赛；而读/写分离+外发安检的工程选择，几乎是给本月所有Agent安全事故（含自家OpenClaw旧案）的答卷。
+📅12月22日（The Decoder/TechCrunch）</p>
+<h3 id="cognition把devin编程智能体送上iphone和ipad手机上雇佣ai工程师">4.
+Cognition把Devin编程智能体送上iPhone和iPad：手机上"雇佣"AI工程师</h3>
+<p><strong>事件简述</strong>：估值<strong>780亿美元</strong>的应用AI实验室Cognition周二将Devin智能体正式带上iOS（9月28日起的候补测试转正），Android版已在Google
+Play公测——且安卓App本身由Devin的机器人编写。开发者可在手机上发起编码会话，Devin在云端持续运行（关掉App照跑），需要决策时推送提醒、PR挂在"Needs"栏等待拍板，支持语音会话边走边指挥；审阅、合并全程不碰电脑。
+<strong>关键数据</strong>：公司估值<strong>780亿美元</strong>｜iOS候补测试<strong>9月28日</strong>起转正｜云端常驻+推送+语音
+<strong>影响分析</strong>：编程智能体的交互单元从"IDE里的Agent"变成"随身可打扰的下属"——当审批PR像回微信，"监督式放权"的默认颗粒度将被重新定义。
+📅12月22日（TechCrunch）</p>
+<p><strong>快讯补充</strong> -
+<strong>标普全球下调英伟达长期信用评级</strong>，理由为"高管监督存在缺陷"，消息日股价跌4.58%（具体档位未披露；MT
+Newswires单一转述、降级收录。11月25日负面观察名单的90天窗口如期落地，与出口管制立法同日双杀）（12月22日）
+-
+<strong>JFrog：约9100个恶意技能操纵skills.sh热榜</strong>，用刷装的安装量登顶"Trending"诱导编码智能体执行脚本，投放窃密木马（浏览器密码/cookies/加密钱包/Steam会话），Linux挂载Windows盘亦中招，仍在上千GitHub仓库扩散（12月22日）
+- <strong>Anthropic同意分担TeraWulf
+52.5亿美元票据1.6875%利息</strong>（此前20年190亿美元401MW算力协议买方罕见垫资）；<strong>马斯克</strong>称"连Meta都借不到钱"的AI基建债务危机已至，Nscale暂停西弗吉尼亚数据中心；<strong>Nebius</strong>与以色列政府签<strong>7.78亿美元</strong>GPU协议（12月22日，readaitime/虎嗅/DCD转述）</p>
+<hr />
+<h2 id="国内动态">🇨🇳 国内动态</h2>
+<h3 id="自变量发布首款wall-b原生服务机器人椰仔模型定义硬件做减法">1.
+自变量发布首款WALL-B原生服务机器人"椰仔"：模型定义硬件做减法</h3>
+<p><strong>事件简述</strong>：自变量机器人周二晚发布首款原生搭载世界统一模型<strong>WALL-B</strong>的服务机器人<strong>椰仔（XCOCOBOT）</strong>，主攻酒店、康养、文旅等生活服务场景。设计哲学是"硬件做减法、智能做加法"：不上双足、不上五指，轮式双臂四舵轮四驱可全向移动、通过60厘米窄门，最大触达1.8米、双臂负载6公斤，标配自研G型夹爪、可选9自由度三指灵巧手，工作噪声低于50分贝、续航4小时以上。核心卖点是WALL-B的跨本体泛化——同一套模型此前已在家庭机器人量子2号与物流分拣双臂机器人上跑通，如今反向定义本体：模型承担通用智能与任务泛化，身体围绕场景做轻量设计。
+<strong>关键数据</strong>：WALL-B<strong>世界统一模型</strong>原生｜过<strong>60cm</strong>窄门｜触达<strong>1.8m</strong>｜负载<strong>6kg</strong>｜噪声<strong>&lt;50dB</strong>
+<strong>影响分析</strong>：继紫东太初4B"一脑多形"（昨日）后，"一套模型N种本体"从口号变成产品发布路径；而参照本周行业报告（万亿市场叙事
+vs
+上半年38亿元真实收入），砍掉炫技硬件、按服务能力定义成本结构，正是具身商业化最缺的方向。
+📅12月22日（量子位）</p>
+<h3
+id="月之暗面发布kimi-k3.2-flash小模型追平pro智能指数主打高吞吐子智能体">2.
+月之暗面发布Kimi K3.2
+Flash：小模型追平Pro智能指数，主打高吞吐子智能体</h3>
+<p><strong>事件简述</strong>：Moonshot周二上线小型模型<strong>Kimi K3.2
+Flash</strong>，回应K3发布以来"要更便宜"的用户诉求。Artificial
+Analysis智能指数v5.1得<strong>43分，与自家旗舰K3.1
+Pro持平</strong>，与MiniMax M4（Max档）并列，领先DeepSeek V4.1-Flash
+1214（38分）5分；多步办公任务AA-Briefcase Elo
+<strong>1747</strong>，距GPT-6.3
+Astra的1750仅3分；GDP.pdf得49%。<strong>1M
+token</strong>上下文，支持文本/图像/视频输入。官方坦承高分数伴随更高token消耗，且最难任务仍是Pro占优，并给出编排范式：Pro负责拆解规划与验收，多个Flash实例并行当子智能体跑代码库、改动与测试。
+<strong>关键数据</strong>：AA指数<strong>43=K3.1 Pro</strong>｜Elo
+<strong>1747</strong> vs Astra
+1750｜<strong>1M</strong>上下文｜输入多模态
+<strong>影响分析</strong>："Pro规划+Flash群执行"把智能体团队的经济学写进官方推荐——模型厂商开始按"组织角色"而非"大小号"定价模型，与昨日Salesforce蜂群论文"组织结构&gt;通信丰富度"互为注脚。
+📅12月22日（The Decoder/Artificial Analysis）</p>
+<h3 id="补录清华等20余家机构开源ruabench具身操作首个全实时评测基准">3.
+【补录】清华等20余家机构开源RUABench：具身操作首个"全实时"评测基准</h3>
+<p><strong>事件简述</strong>：清华大学团队联合正行创新、Sharpa、腾讯Robotics
+X等20余家海内外机构开源行业首个面向机器人操作智能体（RUA）的全实时动态评测基准<strong>RUABench</strong>：模型思考时世界照常运转，推理耗时直接计入任务时间。共<strong>73个动态任务</strong>（57工作流、36技能），覆盖家居/产线/实验室三场景与四类本体（Franka、ARX5双臂、22自由度Sharpa
+Wave灵巧手等），设Offline/慢速1/8x/中速1/4x/实时1x四档计时，专治"不会做"与"来不及"混淆。基于Isaac
+Sim优化后仿真峰值延迟降<strong>96%</strong>，单张工作站显卡跑通全部73项，消费级RTX
+4090可跑72项，全套代码与数据集已开源。（量子位12月21日刊发，落于昨日日报窗口内未覆盖，今日补录）
+<strong>关键数据</strong>：<strong>73</strong>项实时任务｜四档时间压力｜延迟<strong>-96%</strong>｜<strong>RTX
+4090</strong>跑通72/73
+<strong>影响分析</strong>：具身评测从"能不能做对"进入"按时做完"时代——真实部署里时钟不会停表，这条标尺大概率成为明年各家VLA模型的必答题。
+📅12月21日（量子位；昨日窗口内漏报，今日补录）</p>
+<h3 id="快讯补充">4. 快讯补充</h3>
+<ul>
+<li><strong>大模型公司密集切入新药研发，AI制药转向工程化落地</strong>：多家头部大模型厂商将药物研发列为下一主打行业场景。（36氪，12月23日，单一转述降级收录）</li>
+<li><strong>OpenAI为金融服务版ChatGPT接入GPT-6.3
+Astra</strong>：旗舰模型下沉金融合规场景。（OpenAI News，12月23日）</li>
+<li><strong>CoreWeave与Bastille合作，在部分数据中心部署无线入侵检测系统</strong>：新云安全从网络层扩展到射频层。（36氪，12月23日）
+📅12月22-23日（36氪/OpenAI）</li>
+</ul>
+<hr />
+<h2 id="今日论文">📄 今日论文</h2>
+<h3
+id="r³-rsi-freedom-one-model-three-roles-and-the-ability-to-improve-the-improver">1.
+R³ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the
+Improver</h3>
+<p><strong>作者</strong>：Shenxi Wu, Zihe Ji, Xuansheng Wu et al.
+<strong>核心贡献</strong>：把"递归自我改进"做成可演化的三角色框架：同一个模型（Qwen3.8-27B）同时扮演解题者、改进解题者的编辑器、以及"改进编辑器的编辑器"——把权重空间编程对准自身，让"改进能力"本身成为选择目标。三代演化后MATH-Hard/BBH平均修复分在选择面板上升<strong>56.8%</strong>（新种子复测+8.3%），而编辑器自身解题能力几乎不动（≤0.5pp）。更意外的是<strong>跨域迁移</strong>：只在小控制网络上进化的编辑器，其权重编辑把9B模型在490道未见数学题上提升2.24个百分点——比一个直接解题更强的数学专科模型（0.82pp）更有效。
+<strong>为什么重要</strong>：呼应今日Anthropic"半数研究自动化+明年夏RSI预期"的新闻——这是第一篇证明"改进器本身可以被独立进化、且比专科能力更值钱"的工作。若编辑能力可跨任务迁移，"任何有可靠评分的任务都是RSI环境"将从假设变成方法论。
+📄 <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.35479">arXiv:2612.35479</a>
+📅12月21日</p>
+<h3 id="llm-agents-can-beat-commercial-eda-tool-from-scratch">2. LLM
+Agents Can Beat Commercial EDA Tool from Scratch</h3>
+<p><strong>作者</strong>：Ming Chen, Chengrui Gao, Rong-Xi Tan et al.
+<strong>核心贡献</strong>：不问"AI调参"，而是让智能体<strong>从零写出</strong>布局布线工具：仅凭PPA与验证反馈，GPT-6.3-Astra为7个RISC-V设计（45nm/7nm）各自独立开发C++物理设计工具，五项PPA指标全面<strong>超越OpenROAD与某商业流程</strong>、零DRC/DRV违例；单代码库使布局-布线可联合优化；智能体在共享脚手架（工具码+工程playbook）上递归自我改进，迁移到未见设计仍全面跑赢商业流程并提速1.81倍。8小时自研的布局后时序优化器在ISPD
+2026全部12个基准上<strong>击败人类冠军</strong>；8个3D堆叠版面全部通过验证，单die面积较2D商业基线小约40%。
+<strong>为什么重要</strong>：昨日PrimePCB证明Agent"造板卡仍假绿灯"，今天同一战场反向立旗——EDA这个商业软件护城河最深的领域，被证明可被"会写工具的Agent"正面击穿。芯片设计自动化的竞争单位正从"人+工具"变成"Agent+自进化脚手架"。
+📄 <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.35488">arXiv:2612.35488</a>
+📅12月21日</p>
+<h3
+id="when-the-model-holds-the-scalpel-breaking-and-locking-llm-alignment-in-weight-space">3.
+When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in
+Weight Space</h3>
+<p><strong>作者</strong>：Baiyang Dai, Yuanda Xu
+<strong>核心贡献</strong>：RL加固后的安全护栏挡得住静态一次性权重攻击，但当模型自己充当"权重空间程序员"（WSP）——检查激活、写代码改写神经网络权重——护栏塌方：作者实现定向越狱、逐层解对齐，并反向做出<strong>"权重级锁对齐"</strong>（把安全行为直接刻进权重使其难被洗掉）。核心发现：权重空间编程让对齐从"训练期产物"变成可被模型自己外科手术的对象，攻防双方都拿到了手术刀。
+<strong>为什么重要</strong>：为Anthropic"限制预训练类研究+过滤相关训练数据"提供最硬核的技术注脚——当模型能给自己或同行做对齐手术，实验室间的信息隔离就不再是公关姿态，而是有具体威胁模型的防御动作。安全评估的下一个战场在权重里。
+📄 <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.35476">arXiv:2612.35476</a>
+📅12月21日</p>
+<h3
+id="stridekv-accelerating-batched-long-context-decoding-via-periodic-reuse-of-retrieved-kv-cache">4.
+StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse
+of Retrieved KV Cache</h3>
+<p><strong>作者</strong>：Bin Xiao, Yuanhao Guo, Li Yuan, Yonghong
+Tian（北京大学深圳研究生院系团队）
+<strong>核心贡献</strong>：长上下文推理把KV
+cache放CPU、按查询检索小工作集进GPU的方案（ShadowKV/FreeKV等），在<strong>同步大批量</strong>下失效：各请求校正节奏不对齐使批级校正率从B=1的13.98%暴涨到B=32的88.97%，投机预取重叠从71.5%崩到3.6%。StrideKV改为<strong>全批共享的固定步频检索</strong>（每s步取一次，间隔步整批复用GPU工作集）——因为相邻查询选出的token高度重叠（隔步检索与逐步检索的top-1一致率99.4%）。128K
+RULER/LongBench
+v2精度损失仅0.34-0.60分，A100解码吞吐较ShadowKV提升<strong>34.4-66.0%</strong>，60K上下文B=48时完胜同类方案4.5-26.2倍。
+<strong>为什么重要</strong>：Agent时代的真实负载是"多会话长上下文同批解码"，本文精准打在此处——检索式KV管理从"单请求省显存"走向"数据中心批处理真提速"，长上下文成本的下一个数量级在调度而非硬件。
+📄 <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.35527">arXiv:2612.35527</a>
+📅12月21日</p>
+<hr />
+<p><em>本篇为周三日报（新闻窗口12月22日08:00至12月23日08:00
+CST，24h口径；美东12月22日白天/盘后事件按北京时间心算确认落于昨日8AM运行之后，正常收录）。去重说明：美参院/众院出口管制法案两阶段（12-21/12-22帖头条）、Anthropic
+Opus 5.6/Sonnet 5.6发布与限制预训练政策本体（12-20/22帖）、OpenAI
+BSD证明/28小时自加速（12-21帖）、Meta Muse
+Wonder（12-21帖）均不重复；今日Anthropic条目为FT内部数据首披露之新层面。标普下调英伟达信评为11-25帖"负面观察90天窗口"之降级落地（新阶段，MT
+Newswires单一转述、快讯降级收录）。拒收记录：Marvell
+FY27Q3营收31.55亿+FY28指引220亿（12-16帖第9条已覆盖，readaitime再刷）；FTC诉Roblox（非AI主线）；SpaceX
+Starship双回收（航天）；ECB银行网络事件（非AI主线）；Nadella抨击AI实验室/Google删帖澄清/OpenAI否认GPT-6.3降智（评论与澄清类，12-22帖已拒）；El-Erian"英伟达非AI央行"/Tepper
+1929类比/Dan
+Ives访谈/瑞穗目标价/Burry平仓/ARK调仓/Trefis估值系列（纯市场评论）；《中国具身智能商业化报告》（12月19日周六活动超窗，数据仅作椰仔条目趋势背景）；Anthropic过滤训练数据防Claude反公司（限制预训练政策之评论性披露，无独立触发点）；DigiTimes
+2027定制芯片出货超GPU（Tom's
+Hardware转述预测类，无当日触发点）；美股出口管制行情综述（12-22帖已覆盖跌况，今日仅融入快讯背景）。补录1条：RUABench（12月21日量子位刊发，落于昨日帖覆盖窗口但12-22帖未收录）。论文4篇为12月21日提交批次（周三days=3规则），对全部近期帖grep零命中；2612.35396（AI医学影像共同漏检）因偏医疗边缘落选。搜索后端Tavily连续第10日HTTP
+432，全程curl阶梯（readaitime双页+decoder/TC
+RSS+decoder正文+量子位直抓；新浪搜索直连返回空壳未用）。</em></p>
+
+        </div>
+
+        <div class="post-share">
+            <span class="post-share-label">分享到</span>
+            <button class="share-btn share-wechat" id="share-wechat" aria-label="微信分享">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8.691 2.188C3.891 2.188 0 5.476 0 9.53c0 2.212 1.17 4.203 3.002 5.55a.59.59 0 0 1 .213.665l-.39 1.48c-.019.07-.048.141-.048.213 0 .163.13.295.29.295a.326.326 0 0 0 .167-.054l1.903-1.114a.864.864 0 0 1 .717-.098 10.16 10.16 0 0 0 2.837.403c.276 0 .543-.027.811-.05-.857-2.578.157-4.972 1.932-6.446 1.703-1.415 3.882-1.98 5.853-1.838-.576-3.583-4.196-6.348-8.596-6.348zM5.785 5.991c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 0 1-1.162 1.178A1.17 1.17 0 0 1 4.623 7.17c0-.651.52-1.18 1.162-1.18zm5.813 0c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 0 1-1.162 1.178 1.17 1.17 0 0 1-1.162-1.178c0-.651.52-1.18 1.162-1.18zm5.34 2.867c-1.797-.052-3.746.512-5.28 1.786-1.72 1.428-2.687 3.72-1.78 6.22.942 2.453 3.666 4.229 6.884 4.229.826 0 1.622-.12 2.361-.336a.722.722 0 0 1 .598.082l1.584.926a.272.272 0 0 0 .14.047c.134 0 .24-.111.24-.247 0-.06-.023-.12-.038-.177l-.327-1.233a.582.582 0 0 1-.023-.156.49.49 0 0 1 .201-.398C23.024 18.48 24 16.82 24 14.98c0-3.21-2.931-5.837-6.656-6.088V8.89c-.135-.01-.27-.027-.407-.03zm-2.53 3.274c.535 0 .969.44.969.982a.976.976 0 0 1-.969.983.976.976 0 0 1-.969-.983c0-.542.434-.982.97-.982zm4.844 0c.535 0 .969.44.969.982a.976.976 0 0 1-.969.983.976.976 0 0 1-.969-.983c0-.542.434-.982.969-.982z"/></svg>
+                <span>微信</span>
+            </button>
+            <a class="share-btn share-weibo" id="share-weibo" href="#" target="_blank" rel="noopener" aria-label="微博分享">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M10.098 20.323c-3.977.391-7.414-1.406-7.672-4.02-.259-2.609 2.759-5.047 6.74-5.441 3.979-.394 7.413 1.404 7.671 4.018.259 2.6-2.759 5.049-6.739 5.443zM9.05 17.219c-.384.616-1.208.884-1.829.602-.612-.279-.793-.991-.406-1.593.379-.595 1.176-.861 1.793-.601.622.263.82.972.442 1.592zm1.27-1.627c-.141.237-.449.353-.689.253-.236-.09-.313-.361-.177-.586.138-.227.436-.346.672-.24.239.09.315.36.194.573zm.176-2.719c-1.893-.493-4.033.45-4.857 2.118-.836 1.704-.026 3.591 1.886 4.21 1.983.64 4.318-.341 5.132-2.179.8-1.793-.201-3.642-2.161-4.149zm7.563-1.224c-.346-.105-.579-.18-.405-.649.389-1.061.428-1.978.008-2.635-.793-1.242-2.964-1.175-5.458-.034 0 0-.783.343-.583-.279.383-1.215.324-2.229-.27-2.816-1.35-1.334-4.947.047-8.028 3.084C1.199 10.49 0 12.598 0 14.403c0 3.459 4.438 5.558 8.783 5.558 5.693 0 9.482-3.307 9.482-5.933 0-1.588-1.339-2.488-2.206-2.779zm1.719-5.615c-.077.203-.255.34-.46.36l-.349.031c-.22.019-.287-.104-.162-.271l.137-.183c.106-.141.149-.306.122-.466-.026-.157-.124-.291-.267-.366l-.331-.176c-.22-.116-.28-.298-.146-.46.133-.163.361-.22.574-.128l.331.176c.355.188.588.53.641.923.025.182.004.368-.09.56zm2.024-2.187c-.182.477-.603.8-1.087.843l-.824.073c-.518.045-.675-.244-.38-.641l.323-.431c.252-.335.357-.728.295-1.095-.06-.368-.29-.68-.63-.86l-.782-.416c-.517-.276-.659-.699-.344-1.081.314-.383.853-.517 1.354-.252l.781.416c.889.473 1.468 1.325 1.602 2.309.06.454.01.917-.308 1.135z"/></svg>
+                <span>微博</span>
+            </a>
+            <button class="share-btn share-link" id="share-link" aria-label="复制链接">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+                <span>复制链接</span>
+            </button>
+        </div>
+
+        <div class="share-qr-modal" id="share-qr-modal">
+            <div class="share-qr-content">
+                <button class="share-qr-close" id="share-qr-close" aria-label="关闭">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                </button>
+                <p class="share-qr-title">微信扫码分享</p>
+                <img id="share-qr-img" src="" alt="二维码">
+                <p class="share-qr-tip">打开微信扫一扫，分享给好友</p>
+            </div>
+        </div>
+
+        
+        <section class="related-posts" aria-labelledby="related-posts-title">
+            <div class="related-posts-header">
+                <span class="related-posts-kicker">Related</span>
+                <h2 id="related-posts-title">推荐阅读</h2>
+            </div>
+            <div class="related-posts-grid">
+                
+                <article class="related-post-card">
+                    <time datetime="2026-12-22T00:00:00.000Z">2026-12-22</time>
+                    <h3><a href="/2026/12/22/ai-daily-2026-12-22/">【AI 日报】美众院331-0通过芯片出口管制法案送特朗普</a></h3>
+                    
+                    
+                    <p>🔦 今日速览 周二速报（覆盖12月21日白天至22日晨）。美国众议院331-0全票通过《2026出口管制现代化法案》送特朗普签署，管制从Blackwell级芯片延伸至DU...</p>
+                    
+                </article>
+                
+                <article class="related-post-card">
+                    <time datetime="2026-12-21T00:00:00.000Z">2026-12-21</time>
+                    <h3><a href="/2026/12/21/ai-daily-2026-12-21/">【AI 日报】美参议院全票通过芯片出口管制法案包，众院今起表决</a></h3>
+                    
+                    
+                    <p>🔦 今日速览 周一速报（覆盖12月20日白天至21日晨，另补录周末帖遗漏2条）。美国会参议院周日全票通过整合AI OVERWATCH等三法芯片出口管制法案包，众院今起表决...</p>
+                    
+                </article>
+                
+                <article class="related-post-card">
+                    <time datetime="2026-12-20T00:00:00.000Z">2026-12-20</time>
+                    <h3><a href="/2026/12/20/ai-daily-2026-12-20/">【AI 日报】Anthropic收紧Claude研发权限：下一代Opus起禁止预训练研究</a></h3>
+                    
+                    
+                    <p>🔦 今日速览 周日合辑（覆盖12月19日白天至20日晨，补周六帖遗漏）。Anthropic连发两条重磅：开源Rust启发编程语言Rattle（可形式化验证到机器码），同时...</p>
+                    
+                </article>
+                
+                <article class="related-post-card">
+                    <time datetime="2026-12-19T00:00:00.000Z">2026-12-19</time>
+                    <h3><a href="/2026/12/19/ai-daily-2026-12-19/">【AI 日报】Anthropic市值首破2万亿美元，谷歌OpenAI同日甩出Gemini Helium与GPT-Live-1.2</a></h3>
+                    
+                    
+                    <p>🔦 今日速览周末合辑（覆盖12月17日夜间至19日晨）。Anthropic周五收涨12%、市值首次突破2万亿美元，下周纳入纳斯达克100；同日谷歌发布成本导向编程模型Ge...</p>
+                    
+                </article>
+                
+            </div>
+        </section>
+        
+
+        <nav class="post-nav">
+            <div class="post-nav-inner">
+                
+                
+                <a href="/2026/12/22/ai-daily-2026-12-22/" class="post-nav-link post-nav-next">
+                    <span class="nav-dir">下一篇 →</span>
+                    <span class="nav-title">【AI 日报】美众院331-0通过芯片出口管制法案送特朗普</span>
+                </a>
+                
+            </div>
+        </nav>
+    </div>
+
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+    </button>
+</article>
+
+<script>
+(function() {
+    // Reading progress
+    const progressBar = document.getElementById('reading-progress');
+    if (progressBar) {
+        window.addEventListener('scroll', function() {
+            const scrollTop = window.scrollY || document.documentElement.scrollTop;
+            const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+            progressBar.style.width = progress + '%';
+        });
+    }
+
+    // Back to top
+    const backToTop = document.getElementById('back-to-top');
+    if (backToTop) {
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 400) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+        backToTop.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    }
+
+    // Share buttons
+    var pageUrl = encodeURIComponent(location.href);
+    var pageTitle = encodeURIComponent(document.title);
+
+    var weiboBtn = document.getElementById('share-weibo');
+    if (weiboBtn) {
+        weiboBtn.href = 'https://service.weibo.com/share/share.php?url=' + pageUrl + '&title=' + pageTitle;
+    }
+
+    var wechatBtn = document.getElementById('share-wechat');
+    var qrModal = document.getElementById('share-qr-modal');
+    var qrClose = document.getElementById('share-qr-close');
+    var qrImg = document.getElementById('share-qr-img');
+    if (wechatBtn && qrModal && qrImg) {
+        wechatBtn.addEventListener('click', function() {
+            qrImg.src = 'https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=' + encodeURIComponent(location.href);
+            qrModal.classList.add('active');
+        });
+        qrClose.addEventListener('click', function() {
+            qrModal.classList.remove('active');
+        });
+        qrModal.addEventListener('click', function(e) {
+            if (e.target === qrModal) qrModal.classList.remove('active');
+        });
+    }
+
+    var linkBtn = document.getElementById('share-link');
+    if (linkBtn) {
+        linkBtn.addEventListener('click', function() {
+            navigator.clipboard.writeText(location.href).then(function() {
+                var span = linkBtn.querySelector('span');
+                var orig = span.textContent;
+                span.textContent = '已复制';
+                linkBtn.classList.add('copied');
+                setTimeout(function() {
+                    span.textContent = orig;
+                    linkBtn.classList.remove('copied');
+                }, 2000);
+            });
+        });
+    }
+
+    // TOC generation & highlight
+    const content = document.getElementById('post-content');
+    const tocNav = document.getElementById('toc-nav');
+
+    // Label-pill: 给"<p><strong>事件简述：</strong>……" 这种段首短标签型 strong 加 class
+    // 仅当：strong 是 p 的首个节点 + 后面紧跟冒号 + strong 内容 ≤ 8 字
+    if (content) {
+        content.querySelectorAll('p > strong:first-child').forEach(function(s) {
+            if (s.previousSibling) return;
+            var next = s.nextSibling;
+            if (!next || next.nodeType !== 3) return;
+            if (!/^\s*[:：]/.test(next.nodeValue)) return;
+            var txt = s.textContent.replace(/\s+/g, '').trim();
+            if (txt.length > 6) return;  // 长标题（如"1. 记忆即护城河"）不药丸化
+            s.classList.add('inline-label');
+        });
+    }
+
+    if (!content || !tocNav) return;
+
+    const mermaidPattern = /^(flowchart|graph|sequenceDiagram|classDiagram|stateDiagram|stateDiagram-v2|erDiagram|gantt|pie|journey|timeline|mindmap|quadrantChart|gitGraph|C4Context)\b/;
+    const mermaidBlocks = Array.prototype.slice.call(content.querySelectorAll('pre > code.language-mermaid, pre > code.lang-mermaid, pre > code.mermaid'));
+    content.querySelectorAll('figure.highlight.plaintext, figure.highlight.text').forEach(function(figure) {
+        var codePre = figure.querySelector('td.code pre');
+        if (!codePre) return;
+        var source = Array.prototype.map.call(codePre.querySelectorAll('.line'), function(line) {
+            return line.textContent;
+        }).join('\n').trim();
+        if (mermaidPattern.test(source)) {
+            mermaidBlocks.push({ textContent: source, parentNode: figure.parentNode, replaceTarget: figure });
+        }
+    });
+
+    if (mermaidBlocks.length) {
+        mermaidBlocks.forEach(function(code, i) {
+            var diagram = document.createElement('div');
+            diagram.className = 'mermaid';
+            diagram.textContent = code.textContent;
+            diagram.id = 'mermaid-diagram-' + i;
+            (code.replaceTarget || code.parentNode).replaceWith(diagram);
+        });
+
+        var script = document.createElement('script');
+        script.src = '/js/vendor/mermaid.min.js?v=1';
+        script.onload = function() {
+            mermaid.initialize({
+                startOnLoad: false,
+                securityLevel: 'strict',
+                theme: document.documentElement.dataset.theme === 'dark' ? 'dark' : 'default'
+            });
+            mermaid.run({ querySelector: '.mermaid' }).catch(function(err) {
+                console.error('Mermaid render failed:', err);
+            });
+        };
+        document.head.appendChild(script);
+    }
+
+    const headings = content.querySelectorAll('h2, h3, h4');
+    if (headings.length < 2) {
+        document.getElementById('toc-sidebar').style.display = 'none';
+        return;
+    }
+
+    const tocItems = [];
+    headings.forEach(function(h, i) {
+        if (!h.id) h.id = 'toc-h-' + i;
+        var a = document.createElement('a');
+        a.href = '#' + h.id;
+        a.textContent = h.textContent;
+        a.className = 'toc-link toc-' + h.tagName.toLowerCase();
+        a.dataset.target = h.id;
+        a.addEventListener('click', function(e) {
+            e.preventDefault();
+            document.getElementById(h.id).scrollIntoView({ behavior: 'smooth', block: 'start' });
+            history.replaceState(null, null, '#' + h.id);
+        });
+        tocNav.appendChild(a);
+        tocItems.push({ el: a, target: h });
+    });
+
+    // Highlight current heading
+    var currentActive = null;
+    function updateActive() {
+        var scrollPos = window.scrollY + 120;
+        var active = null;
+        for (var i = tocItems.length - 1; i >= 0; i--) {
+            if (tocItems[i].target.offsetTop <= scrollPos) {
+                active = tocItems[i].el;
+                break;
+            }
+        }
+        if (!active && tocItems.length) active = tocItems[0].el;
+        if (currentActive === active) return;
+        if (currentActive) currentActive.classList.remove('active');
+        if (active) active.classList.add('active');
+        currentActive = active;
+    }
+    window.addEventListener('scroll', updateActive, { passive: true });
+    updateActive();
+})();
+</script>
+
+    </main>
+    
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-stats" aria-label="Site statistics">
+            <span class="footer-stat">
+                <span class="footer-stat-label">访问量</span>
+                <strong id="busuanzi_value_site_pv">--</strong>
+            </span>
+            <span class="footer-stat">
+                <span class="footer-stat-label">访客</span>
+                <strong id="busuanzi_value_site_uv">--</strong>
+            </span>
+            <span class="footer-stat">
+                <span class="footer-stat-label">文章</span>
+                <strong>188</strong>
+            </span>
+            <span class="footer-stat" title="sitemap.xml 中可索引 URL 数">
+                <span class="footer-stat-label">索引页</span>
+                <strong id="site-index-count">--</strong>
+            </span>
+        </div>
+        <p class="copyright">
+            &copy; 2017 - 2026 
+            Garry Xu
+        </p>
+        <p class="powered">Powered by <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a> & Modern</p>
+    </div>
+</footer>
+<script>
+(function() {
+    var el = document.getElementById('site-index-count');
+    if (!el || !window.fetch) return;
+    fetch('/sitemap.xml', { cache: 'no-store' })
+        .then(function(res) {
+            if (!res.ok) throw new Error('sitemap unavailable');
+            return res.text();
+        })
+        .then(function(xml) {
+            var count = (xml.match(/<url>/g) || []).length;
+            el.textContent = count ? String(count) : '--';
+        })
+        .catch(function() {
+            el.textContent = '--';
+        });
+})();
+</script>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+
+    <script src="/js/theme.js"></script>
+</body>
+</html>
