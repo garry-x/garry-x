@@ -11,7 +11,24 @@
   <rights>All rights reserved 2026, Garry Xu</rights>
   <subtitle>Recording Life</subtitle>
   <title>Garry's Blog</title>
-  <updated>2026-12-24T00:44:50.021Z</updated>
+  <updated>2026-12-25T00:43:09.139Z</updated>
+  <entry>
+    <author>
+      <name>Garry Xu</name>
+    </author>
+    <category term="AI日报" scheme="https://garryx.com/categories/AI%E6%97%A5%E6%8A%A5/"/>
+    <category term="AI" scheme="https://garryx.com/tags/AI/"/>
+    <category term="人工智能" scheme="https://garryx.com/tags/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/"/>
+    <category term="日报" scheme="https://garryx.com/tags/%E6%97%A5%E6%8A%A5/"/>
+    <id>https://garryx.com/2026/12/25/ai-daily-2026-12-25/</id>
+    <link href="https://garryx.com/2026/12/25/ai-daily-2026-12-25/"/>
+    <published>2026-12-25T00:00:00.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="今日速览">🔦]]>
+    </summary>
+    <title>【AI 日报】547名数学家联名抵制Anthropic研究员：1458万行AI代码冒充伟大证明</title>
+    <updated>2026-12-25T00:43:09.139Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Garry Xu</name>
@@ -343,22 +360,5 @@ Work 模式、把智能体功能并入普通对话。DeepSeek]]>
     </summary>
     <title>【AI 日报】OpenAI与Anthropic联署确认：AI发现互联网加密数学弱点，后量子迁移提前至2027上半年</title>
     <updated>2026-12-06T00:47:38.961Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Garry Xu</name>
-    </author>
-    <category term="AI日报" scheme="https://garryx.com/categories/AI%E6%97%A5%E6%8A%A5/"/>
-    <category term="AI" scheme="https://garryx.com/tags/AI/"/>
-    <category term="人工智能" scheme="https://garryx.com/tags/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/"/>
-    <category term="日报" scheme="https://garryx.com/tags/%E6%97%A5%E6%8A%A5/"/>
-    <id>https://garryx.com/2026/12/05/ai-daily-2026-12-05/</id>
-    <link href="https://garryx.com/2026/12/05/ai-daily-2026-12-05/"/>
-    <published>2026-12-05T00:00:00.000Z</published>
-    <summary>
-      <![CDATA[<h2 id="🔦-今日速览"><a href="#🔦-今日速览" class="headerlink" title="🔦 今日速览"></a>🔦]]>
-    </summary>
-    <title>【AI 日报】OpenAI年化收入停在500亿美元，英伟达10-Q逾期不交引发AI股重挫</title>
-    <updated>2026-12-05T00:33:41.696Z</updated>
   </entry>
 </feed>
