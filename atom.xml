@@ -11,7 +11,24 @@
   <rights>All rights reserved 2026, Garry Xu</rights>
   <subtitle>Recording Life</subtitle>
   <title>Garry's Blog</title>
-  <updated>2026-12-30T00:26:56.079Z</updated>
+  <updated>2026-12-31T00:34:29.927Z</updated>
+  <entry>
+    <author>
+      <name>Garry Xu</name>
+    </author>
+    <category term="AI日报" scheme="https://garryx.com/categories/AI%E6%97%A5%E6%8A%A5/"/>
+    <category term="AI" scheme="https://garryx.com/tags/AI/"/>
+    <category term="人工智能" scheme="https://garryx.com/tags/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/"/>
+    <category term="日报" scheme="https://garryx.com/tags/%E6%97%A5%E6%8A%A5/"/>
+    <id>https://garryx.com/2026/12/31/ai-daily-2026-12-31/</id>
+    <link href="https://garryx.com/2026/12/31/ai-daily-2026-12-31/"/>
+    <published>2026-12-31T00:00:00.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="今日速览">🔦]]>
+    </summary>
+    <title>【AI 日报】NYT曝SpaceX用Claude输出秘密训练Grok一年，百余人蒸馏项目遭封禁</title>
+    <updated>2026-12-31T00:34:29.927Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Garry Xu</name>
@@ -339,25 +356,5 @@ Work 模式、把智能体功能并入普通对话。DeepSeek]]>
     </summary>
     <title>【AI 日报】OpenAI发布GPT-6.3 Astra：首次原生理解音视频，持久模式连续工作超一天</title>
     <updated>2026-12-12T00:05:39.052Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Garry Xu</name>
-    </author>
-    <category term="AI日报" scheme="https://garryx.com/categories/AI%E6%97%A5%E6%8A%A5/"/>
-    <category term="AI" scheme="https://garryx.com/tags/AI/"/>
-    <category term="人工智能" scheme="https://garryx.com/tags/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/"/>
-    <category term="日报" scheme="https://garryx.com/tags/%E6%97%A5%E6%8A%A5/"/>
-    <id>https://garryx.com/2026/12/11/ai-daily-2026-12-11/</id>
-    <link href="https://garryx.com/2026/12/11/ai-daily-2026-12-11/"/>
-    <published>2026-12-11T00:00:00.000Z</published>
-    <summary>
-      <![CDATA[<h2 id="今日速览">🔦 今日速览</h2>
-<p>Anthropic 12月10日宣布 Claude Duet
-结束研究预览，取消候补名单，向150多个国家的 Pro/Max/Ultra/Team
-订阅用户开放（EEA、英国、瑞士除外）。宏观面，美国11月]]>
-    </summary>
-    <title>【AI 日报】Claude Duet结束研究预览：取消候补名单，向150多个国家开放</title>
-    <updated>2026-12-11T00:05:50.086Z</updated>
   </entry>
 </feed>
