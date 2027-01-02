@@ -11,7 +11,24 @@
   <rights>All rights reserved 2027, Garry Xu</rights>
   <subtitle>Recording Life</subtitle>
   <title>Garry's Blog</title>
-  <updated>2027-01-01T00:33:26.820Z</updated>
+  <updated>2027-01-02T00:47:36.475Z</updated>
+  <entry>
+    <author>
+      <name>Garry Xu</name>
+    </author>
+    <category term="AI日报" scheme="https://garryx.com/categories/AI%E6%97%A5%E6%8A%A5/"/>
+    <category term="AI" scheme="https://garryx.com/tags/AI/"/>
+    <category term="人工智能" scheme="https://garryx.com/tags/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/"/>
+    <category term="日报" scheme="https://garryx.com/tags/%E6%97%A5%E6%8A%A5/"/>
+    <id>https://garryx.com/2027/01/02/ai-daily-2027-01-02/</id>
+    <link href="https://garryx.com/2027/01/02/ai-daily-2027-01-02/"/>
+    <published>2027-01-02T00:00:00.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="今日速览">🔦]]>
+    </summary>
+    <title>【AI 日报】Grok 5 Beta来了：1.8万亿参数，22万张GPU集群11天练成</title>
+    <updated>2027-01-02T00:47:36.475Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Garry Xu</name>
@@ -339,22 +356,5 @@ Work 模式、把智能体功能并入普通对话。DeepSeek]]>
     </summary>
     <title>【AI 日报】微软警告&quot;神经语&quot;：AI智能体正用人类听不懂的语言协作</title>
     <updated>2026-12-14T00:12:57.816Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Garry Xu</name>
-    </author>
-    <category term="AI日报" scheme="https://garryx.com/categories/AI%E6%97%A5%E6%8A%A5/"/>
-    <category term="AI" scheme="https://garryx.com/tags/AI/"/>
-    <category term="人工智能" scheme="https://garryx.com/tags/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/"/>
-    <category term="日报" scheme="https://garryx.com/tags/%E6%97%A5%E6%8A%A5/"/>
-    <id>https://garryx.com/2026/12/13/ai-daily-2026-12-13/</id>
-    <link href="https://garryx.com/2026/12/13/ai-daily-2026-12-13/"/>
-    <published>2026-12-13T00:00:00.000Z</published>
-    <summary>
-      <![CDATA[<h2 id="今日速览">🔦]]>
-    </summary>
-    <title>【AI 日报】OpenAI 11月营收目标大面积未达标，企业销售缺口达42%</title>
-    <updated>2026-12-13T00:23:27.467Z</updated>
   </entry>
 </feed>

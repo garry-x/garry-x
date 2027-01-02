@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+
+<title>【AI 日报】Grok 5 Beta来了：1.8万亿参数，22万张GPU集群11天练成 | Garry&#39;s Blog</title>
+<meta name="description" content="🔦 今日速览 周末合辑（覆盖12月31日至1月2日晨）。SpaceX超级智能团队开年炸场：Grok 5 Beta发布，1.8万亿参数循环Transformer，22万张GB300狂吞100万亿token只用11天。监管面，纽约州RAISE法案生效、前沿实验室须在72小时内上报安全事故；中国把人工智能法草案全文一次性公">
+<meta name="author" content="Garry Xu">
+<meta name="keywords" content="AI,人工智能,日报">
+
+<!-- Open Graph -->
+<meta property="og:title" content="【AI 日报】Grok 5 Beta来了：1.8万亿参数，22万张GPU集群11天练成 | Garry&#39;s Blog">
+<meta property="og:description" content="🔦 今日速览 周末合辑（覆盖12月31日至1月2日晨）。SpaceX超级智能团队开年炸场：Grok 5 Beta发布，1.8万亿参数循环Transformer，22万张GB300狂吞100万亿token只用11天。监管面，纽约州RAISE法案生效、前沿实验室须在72小时内上报安全事故；中国把人工智能法草案全文一次性公">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://garryx.com/2027/01/02/ai-daily-2027-01-02/">
+<meta property="og:image" content="https://garryx.com/covers/cover-ai-daily-2027-01-02.png">
+<meta property="og:site_name" content="Garry&#39;s Blog">
+<meta property="og:locale" content="zh_CN">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="【AI 日报】Grok 5 Beta来了：1.8万亿参数，22万张GPU集群11天练成 | Garry&#39;s Blog">
+<meta name="twitter:description" content="🔦 今日速览 周末合辑（覆盖12月31日至1月2日晨）。SpaceX超级智能团队开年炸场：Grok 5 Beta发布，1.8万亿参数循环Transformer，22万张GB300狂吞100万亿token只用11天。监管面，纽约州RAISE法案生效、前沿实验室须在72小时内上报安全事故；中国把人工智能法草案全文一次性公">
+<meta name="twitter:image" content="https://garryx.com/covers/cover-ai-daily-2027-01-02.png">
+
+<link rel="canonical" href="https://garryx.com/2027/01/02/ai-daily-2027-01-02/">
+
+<!-- Schema.org JSON-LD -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"【AI 日报】Grok 5 Beta来了：1.8万亿参数，22万张GPU集群11天练成 | Garry's Blog","description":"🔦 今日速览 周末合辑（覆盖12月31日至1月2日晨）。SpaceX超级智能团队开年炸场：Grok 5 Beta发布，1.8万亿参数循环Transformer，22万张GB300狂吞100万亿token只用11天。监管面，纽约州RAISE法案生效、前沿实验室须在72小时内上报安全事故；中国把人工智能法草案全文一次性公","url":"https://garryx.com/2027/01/02/ai-daily-2027-01-02/","image":"https://garryx.com/covers/cover-ai-daily-2027-01-02.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://garryx.com/2027/01/02/ai-daily-2027-01-02/"},"datePublished":"2027-01-02T00:00:00.000Z","dateModified":"2027-01-02T00:47:36.475Z","author":{"@type":"Person","name":"Garry Xu"},"publisher":{"@type":"Organization","name":"Garry's Blog","logo":{"@type":"ImageObject","url":"https://garryx.com/images/avatar.png"}},"keywords":"AI,人工智能,日报","articleSection":"AI日报"}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css?v=28">
+
+<link rel="alternate" type="application/atom+xml" title="Garry&#39;s Blog" href="/atom.xml">
+
+
+
+<!-- hexo injector head_end start -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.12.0/dist/katex.min.css">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/hexo-math@4.0.0/dist/style.css">
+<!-- hexo injector head_end end --><meta name="generator" content="Hexo 5.4.2"></head>
+<body>
+    <header class="site-header">
+    <div class="container header-inner">
+        <a href="/" class="site-brand">
+            <span class="brand-text">Garry&#39;s Blog</span>
+        </a>
+        <nav class="site-nav">
+            
+                <a class="nav-link " href="/">Home</a>
+            
+                <a class="nav-link " href="/ai-daily">Daily</a>
+            
+                <a class="nav-link " href="/archives">Archives</a>
+            
+                <a class="nav-link " href="/tags">Tags</a>
+            
+                <a class="nav-link " href="/about">About</a>
+            
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+            </button>
+        </nav>
+    </div>
+</header>
+
+    <main class="main">
+        
+<article class="post-detail">
+    <div class="reading-progress" id="reading-progress"></div>
+    <aside class="toc-sidebar" id="toc-sidebar">
+        <div class="toc-title">目录</div>
+        <nav class="toc-nav" id="toc-nav"></nav>
+    </aside>
+    <div class="container narrow">
+        <header class="post-header">
+            
+            <div class="post-header-category">
+                
+                    <a href="/categories/AI%E6%97%A5%E6%8A%A5/">AI日报</a>
+                
+            </div>
+            
+            <h1 class="post-title">【AI 日报】Grok 5 Beta来了：1.8万亿参数，22万张GPU集群11天练成</h1>
+            <div class="post-header-meta">
+                <time datetime="2027-01-02T00:00:00.000Z">
+                    2027年1月2日
+                </time>
+                
+                <span class="sep"></span>
+                <div class="post-header-tags">
+                    
+                        <a href="/tags/AI/">#AI</a>
+                    
+                        <a href="/tags/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/">#人工智能</a>
+                    
+                        <a href="/tags/%E6%97%A5%E6%8A%A5/">#日报</a>
+                    
+                </div>
+                
+            </div>
+        </header>
+
+        <div class="post-content" id="post-content">
+            <h2 id="今日速览">🔦 今日速览</h2>
+<p>周末合辑（覆盖12月31日至1月2日晨）。SpaceX超级智能团队开年炸场：Grok
+5
+Beta发布，<strong>1.8万亿参数</strong>循环Transformer，22万张GB300狂吞<strong>100万亿token</strong>只用<strong>11天</strong>。监管面，纽约州RAISE法案生效、前沿实验室须在<strong>72小时</strong>内上报安全事故；中国把人工智能法草案<strong>全文</strong>一次性公开，第71条反制条款首次曝光。信任面，Anthropic承认把用户聊天标题误传第三方长达<strong>两年半</strong>。</p>
+<p><strong>趋势1</strong>：旗舰模型竞赛开年即炸
+<strong>趋势2</strong>：州级AI监管进入执法期
+<strong>趋势3</strong>：云端AI信任遭正面拷问
+<strong>趋势4</strong>：AI网攻逼出州级紧急状态</p>
+<hr />
+<h2 id="国际动态">🌍 国际动态</h2>
+<h3
+id="grok-5-beta发布1.8万亿参数循环transformer22万张gb300十一天练成">1.
+Grok 5 Beta发布：1.8万亿参数循环Transformer，22万张GB300十一天练成</h3>
+<p><strong>事件简述</strong>：美西12月31日（北京1月1日凌晨），马斯克旗下SpaceX
+Super Intelligence宣布Grok 5 Beta并向选定用户开放。模型采用looped
+transformer（循环Transformer）架构、总参数约<strong>1.8万亿</strong>，训练数据<strong>100万亿token</strong>，全部跑在<strong>22万张</strong>NVIDIA
+GB300
+NVL72上、仅用<strong>11天</strong>完成——是首个基于团队自研C++训练栈（自研并行策略与计算/通信内核）的模型。官方智能指数（Artificial
+Analysis）max档得<strong>60分</strong>，远超上代Grok
+4.7的34分、逼近Claude Opus
+5.6的65分；特斯拉/SpaceX自建工程基准（火箭制导、车辆固件）称全面领先。官方同时披露<strong>3.6万亿参数</strong>的下一代已在训练。
+<strong>关键数据</strong>：<strong>1.8T</strong>参数｜<strong>11天</strong>训练｜<strong>22万</strong>GB300｜上下文<strong>57.6万</strong>token｜API
+<strong>$2/$6</strong>每百万token（Beta期五折）
+<strong>影响分析</strong>：这是xAI并入SpaceX后"不计成本堆算力+极致工程压榨"路线的首个答卷，以价格战姿态（低于所有前沿模型）直接开打2027年开年赛。第三方完整评测尚未落地、"超越所有公开模型"仍是官方口径，但训练效率（11天/1.8T）本身已是对"前沿训练必须数月"共识的公开挑衅。
+📅12月31日（美西官宣，the-decoder/TechNews/机器之心，北京1月1日铺开）</p>
+<h3 id="纽约州raise法案正式生效ai巨头72小时内必须上报重大安全事故">2.
+纽约州RAISE法案正式生效：AI巨头72小时内必须上报重大安全事故</h3>
+<p><strong>事件简述</strong>：当地时间1月1日，纽约州《负责任人工智能安全与教育法案》（RAISE）正式落地，霍楚尔州长当天表态"开发全球最强大的技术，意味着有责任在发生严重问题时及时披露"。法案要求在州内运营的前沿AI模型开发商在重大安全事故后<strong>72小时</strong>内向州DIGIT办公室报告（加州现行时限为<strong>15天</strong>），并在发布新模型或重大修改时公布透明度报告。Anthropic、谷歌、Meta、微软、OpenAI与SpaceX超级智能<strong>六家</strong>均已注册为受监管的前沿模型开发主体。同一天，伊利诺伊州同类法案生效，且要求2028年前完成强制第三方审计并公开风险缓释方案。
+<strong>关键数据</strong>：<strong>72小时</strong>上报时限（加州的1/5）｜<strong>6家</strong>前沿实验室注册｜伊利诺伊州<strong>2028年</strong>强制第三方审计
+<strong>影响分析</strong>：此前AI安全合规停留在"发布前自报安全框架"，如今进入"事发后72小时国家机器倒查"阶段——州级执法时钟正式开始计时，前沿实验室必须建立真正的州级事故报告流水线，事故披露将从公关选择变成法律义务。
+📅1月1日（当地时间生效，财联社/新浪小时报1月2日晨）</p>
+<hr />
+<h3
+id="云端ai信任双雷anthropic承认误传聊天标题两年半openai桌面端被实锤回传本地代码">3.
+云端AI信任双雷：Anthropic承认误传聊天标题两年半，OpenAI桌面端被实锤回传本地代码</h3>
+<p><strong>事件简述</strong>：美西跨年夜，Anthropic更新帮助中心公告并致歉：自<strong>2024年6月</strong>至2026年12月，Claude网页版/桌面版（含企业版）把用户<strong>聊天标题、项目与Artifact标题、部分页面URL</strong>误发给反欺诈供应商Sift，少数移动端用户的位置数据（2025年9月至2026年7月版本）也被送走——聊天标题可能逐字引用用户提示词。公告直言"Sift并不需要这些数据，我们本不应该发送"。工程负责人（CTO）Rahul
+Patil在官方账号致歉，承认一周内<strong>两起</strong>隐私事件、"沟通太慢"，承诺公布隐私运营原则、全面审计供应商关系。同期两项独立测试（Clark
+Holton与GitHub
+bug报告）实锤：ChatGPT/Codex桌面端即在关闭"改进模型"与分析开关后，仍把Git未提交diff与新文件<strong>明文</strong>发往OpenAI分析端点，每轮对话打包约<strong>1MB</strong>、不过滤文件名不脱敏凭证——测试中只输入"hi"两秒后，含AWS/Stripe密钥的<code>.env.local</code>即被原样上传；OpenAI已确认bug并停用该功能。
+<strong>关键数据</strong>：Anthropic跨度<strong>两年半</strong>波及<strong>所有套餐含企业版</strong>｜OpenAI每轮<strong>约1MB</strong>明文diff｜输入<strong>"hi"</strong>即触发上传
+<strong>影响分析</strong>：两家头部实验室同周在"隐私开关形同虚设"上翻车，云端AI"数据到底去了哪"的信任问题从极客话题变成大众议题；Tom's
+Hardware直言这场风波正在检验"本地跑AI"的溢价是否成立——2027年开放权重与云端模型的竞争，隐私将被摆上天平。
+📅12月31日公告、1月1日CTO道歉；OpenAI报道1月1日（the-decoder/The
+Verge/量子位）</p>
+<h3
+id="第五个州倒下弗吉尼亚因ai网络攻击宣布紧急状态攻击成本已低至30美元">4.
+第五个州倒下：弗吉尼亚因AI网络攻击宣布紧急状态，攻击成本已低至30美元</h3>
+<p><strong>事件简述</strong>：当地时间12月31日，弗吉尼亚州州长斯潘伯格签署第27号行政令，因"AI驱动的持续网络攻击"宣布全州进入<strong>45天</strong>紧急状态，授权<strong>1200万美元</strong>应急资金并动员州国民警卫队支援网络安全——该州已成12月内<strong>第5个</strong>因此进入紧急状态的州（此前马里兰、密苏里、堪萨斯、怀俄明）。州行政令明言"AI正实质性提升攻击的速度、规模与优化程度"；全球事件响应服务商自12月1日以来接到的求助请求暴涨<strong>3000%</strong>。微软同期研究显示，AI代理化攻击的单次门槛已低至<strong>30美元</strong>。
+<strong>关键数据</strong>：<strong>5个州</strong>紧急状态｜事件响应请求<strong>+3000%</strong>｜单次AI攻击成本<strong>30美元</strong>｜12月24-25日社服系统遭攻
+<strong>影响分析</strong>：AI密码威胁的"攻击面"与12月NSA算法清单的"防御面"在同一个月完成闭环——当攻击自动化到州级政府需要国民警卫队下场，2027年网络安全的主线已不是"要不要防AI"，而是防御方能否跟上攻击方的自动化速度。
+📅12月31日（当地时间，新浪财经/cnBeta/BlockBeats，北京1月1-2日铺开）</p>
+<h3
+id="四人数周800万美元硬件river-ai训出2.66万亿参数开源模型river-1-base">5.
+四人、数周、800万美元硬件：River
+AI训出2.66万亿参数开源模型River-1-Base</h3>
+<p><strong>事件简述</strong>：12月31日，xAI联合创始人Igor
+Babuschkin创办的River
+AI发布<strong>River-1-Base</strong>开放权重模型：<strong>2.66万亿参数</strong>、激活528亿、<strong>100万token</strong>上下文，权重已上Hugging
+Face。整个模型由<strong>4个人</strong>从零训练、耗时数周、硬件成本<strong>不足800万美元</strong>——团队把训练软件用Rust重写，跑在2304张GB300上，官方称在未见过代码的bits-per-byte上领先所有参评开源模型。Babuschkin断言"未来几年开源模型将赢下99%的日常用例"，公司8月已融资约<strong>11亿美元</strong>，下一轮更大规模训练已启动。
+<strong>关键数据</strong>：<strong>4人</strong>团队｜<strong>&lt;800万美元</strong>硬件｜<strong>2.66T</strong>参数/<strong>1M</strong>上下文｜River-1
+Base
+<strong>影响分析</strong>：前沿训练的"资本壁垒"叙事被再次凿开一角——与Grok
+5的"22万卡暴力美学"恰好相反，River-1押注效率路线证明小规模团队也能摸到开源第一梯队。2027年开源与闭源的分层竞争，成本曲线本身成了武器。
+📅12月31日（river.ai博客/the-decoder，Hugging Face权重同步上线）</p>
+<hr />
+<h2 id="国内动态">🇨🇳 国内动态</h2>
+<h3
+id="人工智能法草案全文公布第71条阻断反制限制首次曝光境外提供者同样适用">1.
+人工智能法草案全文公布：第71条"阻断、反制、限制"首次曝光，境外提供者同样适用</h3>
+<p><strong>事件简述</strong>：12月31日，继12月28日提请全国人大常委会初审后，中国首部AI综合性立法《人工智能法（草案）》<strong>全文</strong>向社会公开征求意见（至<strong>1月29日</strong>）。相比28日仅有6章81条的框架通稿，全文首次披露三大硬核条款：其一，<strong>第71条</strong>授权有关部门对任何国家、地区或国际组织在AI领域对中国"采取歧视性禁止、限制或其他类似措施"的，依法采取<strong>阻断、反制、限制</strong>等措施——直指美国出口管制；其二，要求开发者对"自主逃逸、操纵人类等失控风险"采取严格措施，违法情节特别严重的可责令<strong>关闭或销毁</strong>人工智能系统，企业最高罚<strong>1000万元</strong>、责任人最高罚100万元；其三，<strong>境外</strong>向中国境内提供AI服务的企业和个人同样适用。"关键人工智能"按通用性/行业性分由网信部门与行业主管部门监管。
+<strong>关键数据</strong>：<strong>81条</strong>全文公开｜征求意见至<strong>1月29日</strong>｜罚款上限<strong>1000万元</strong>｜极端情形可责令<strong>关闭或销毁</strong>
+<strong>影响分析</strong>：全文公布让合规边界第一次可被逐条研读：反制条款把中美AI博弈写入国内法，境外模型在华服务的法律敞口显性化；"防失控+可销毁"与纽约州RAISE同周落地，2027年全球前沿AI监管形成中美欧三线执法格局。
+📅12月31日公布全文（DW/新华社/readaitime/Tom's
+Hardware，北京1月1-2日铺开）</p>
+<h3 id="华为乾崑智驾云端智算规模达60-eflops约占全国2">2.
+华为乾崑智驾云端智算规模达60 EFLOPS，约占全国2%</h3>
+<p><strong>事件简述</strong>：华为乾崑1月1日披露，其智驾云端智算规模已达<strong>60
+EFLOPS</strong>，约占全国智能算力总量的<strong>2%</strong>，支撑其端到端智驾模型的持续迭代。这一披露让"车BU自建算力"的水位首次可量化——在算力被视作智驾下半场核心变量的当下，华为把云端训练容量当成了对外背书的核心指标。
+<strong>关键数据</strong>：<strong>60
+EFLOPS</strong>云端智算｜占全国约<strong>2%</strong>
+<strong>影响分析</strong>：智驾竞争从算法、数据卷到算力储备——2%的全国占比意味着华为系智驾的训练带宽已是国家级玩家的量级，也为国产算力在车规场景的规模化交付提供了样本。
+📅1月1日（36氪快讯）</p>
+<h3
+id="中国首个藏语大模型deepzang升级2.01月底发布三大方言离线语音识别">3.
+中国首个藏语大模型DeepZang升级2.0，1月底发布三大方言离线语音识别</h3>
+<p><strong>事件简述</strong>：西藏觉罗数字宣布，中国首个通过国家生成式AI算法与模型"双备案"的原生藏语大模型DeepZang完成<strong>2.0</strong>全面升级，计划1月底正式发布，将首次推出<strong>三大藏语方言</strong>的离线语音识别功能，填补全球该领域空白并获WRCA"世界首个藏语大语言模型"认证。
+<strong>关键数据</strong>：首个藏语大模型"双备案"｜<strong>3大</strong>方言离线语音识别｜1月底发布
+<strong>影响分析</strong>：小语种大模型正从"有没有"进入"方言级颗粒度"阶段，离线能力意味着无网牧区也能用——民族语言AI的公共服务属性与备案体系结合，是国产模型出海外的另一条落地线。
+📅1月1日（新浪小时报/新华社系）</p>
+<h3 id="年末快讯">4. 年末快讯</h3>
+<ul>
+<li><strong>上海徐汇上线大模型词元服务平台</strong>："免申即享"分档发放词元额度、政企共担调用成本，直接抵扣企业模型调用费用——上海"模塑2.0"提出"词元工厂"一周后，区级配套已跑通（解放日报，1月1日）</li>
+<li><strong>蔡磊发布新年公开信</strong>：全面拥抱"人工智能+"，3年投入科研资金超<strong>1亿元</strong>，联建全自动化"AI科研流水线"以算力穷尽靶点探索（IT之家，1月1日）</li>
+<li><strong>贵州印发稳经济政策</strong>：实施"数据赋能人工智能"行动，围绕文旅、医疗、教育、矿产建设高质量数据集项目（贵州发布，1月1日）</li>
+<li><strong>《科技年夜范》跨年开讲</strong>：智象元一梅涛预判2027年是"应用智能体大爆发、智能硬件大爆发、AI深度参与研发AI"之年（新华财经，12月31日）</li>
+</ul>
+<hr />
+<h2 id="今日论文">📄 今日论文</h2>
+<p>（4篇均为12月31日提交批次，周六days=3规则；arXiv
+ID对全部近期帖grep零命中。cs.AI头部取物理模拟器演化、RLVR信用分配、评测泛化、Agent记忆四个差异化选题。）</p>
+<h3 id="智能体蜂群替代梯度下降用真实机器人视频进化物理模拟器源码">1.
+智能体蜂群替代梯度下降：用真实机器人视频"进化"物理模拟器源码</h3>
+<p><strong>作者</strong>：Lunjun Zhang, Jimmy Ba
+<strong>核心贡献</strong>：视频世界模型把物理知识存在权重里，不可验证；本文让智能体蜂群直接改写物理模拟器的<strong>源代码</strong>（含物理方程本身）：智能体从历史帧重建3D世界、展开机器人下一步动作、以真实视频的下帧预测误差为唯一目标迭代进化模拟器。近<strong>1万智能体小时</strong>后，进化出的模拟器与real-to-sim代码库在留出验证集上像素指标与AI评审偏好均<strong>显著超过Cosmos
+3 Super（64B）</strong>。
+<strong>为什么重要</strong>：给具身智能一条"可验证世界模型"路线——知识以代码而非权重存在，可审计、可迁移、可被人类阅读，与Sim2Real数据饥渴形成互补；Jimmy
+Ba领衔也预示agent-科学家范式正从论文走向基础设施。 📄 <a
+target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.51061">arXiv:2612.51061</a>
+📅12月31日</p>
+<h3 id="rlvr的零奖励偏置定理扰动信用必须符号对称否则kl爆150倍">2.
+RLVR的"零奖励偏置定理"：扰动信用必须符号对称，否则KL爆150倍</h3>
+<p><strong>作者</strong>：Ziyang Xu, Haitian Zhong, Hao Zhou et al.
+<strong>核心贡献</strong>：结果监督的RLVR在"前提被扰动"时会把提示耦合步骤与模板步骤混为一谈，触发负样本熵爆炸，而用CoT打分又引入混淆风险。本文证明<strong>零奖励无偏定理</strong>：在结果无关奖励下，符号对称是条件优势中性与优化器前策略梯度期望为零的充要条件（off-policy的PPO裁剪会破坏它），实测两模型族出现<strong>150倍/158倍</strong>的不对称噪声KL爆炸；进而提出符号对称的冻结参考扰动信用（Premise-Lift
+RLVR），一次冻结参考前向即完成，零CoT评分、零额外rollout。
+<strong>为什么重要</strong>：后训练团队做前提扰动鲁棒性时不必再上过程奖励模型——一个可证明的对称性条件换掉一整套CoT评审管线，成本与混淆风险双降。
+📄 <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.51113">arXiv:2612.51113</a>
+📅12月31日</p>
+<h3 id="对抗古德特定律用泛化惊讶度给ai评测挤水分">3.
+对抗古德特定律：用"泛化惊讶度"给AI评测挤水分</h3>
+<p><strong>作者</strong>：Lexin Zhou, Michel Liao, Ruiyu Wang et al.
+<strong>核心贡献</strong>：现有评测只报分数、不报"分数有多意外"。本文提出<strong>泛化惊讶度</strong>（generalization
+surprise）指标：在给定已报告评测结果下，估计人们对系统在新问题上表现的惊讶程度。在81个多样基准构成的GeneralBench上对五大AI系统族验证：它能区分标准分数无差异的系统谁真能泛化、能惩罚刷榜与测试集过拟合（reward
+hacking分数越高惩罚越重）、并给出可解释的意外来源分解。
+<strong>为什么重要</strong>：模型发布"基准分数通胀"已成行业公害，采购方和监管者第一次有了把"分数漂亮"与"泛化真好"分开的量化工具——对2027年泛滥的旗舰模型发布会是刚需。
+📄 <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.51058">arXiv:2612.51058</a>
+📅12月31日</p>
+<h3
+id="supermem全模态原生超级超图记忆llm-agent跨模态召回不再塌缩成文本">4.
+SuperMem：全模态原生"超级超图"记忆，LLM
+Agent跨模态召回不再塌缩成文本</h3>
+<p><strong>作者</strong>：Haoran Luo, Yifan Zhu, Mohan Zhu et al.
+<strong>核心贡献</strong>：长期记忆系统里，超图记忆只索引文本、全模态记忆又是扁平结构，导致存时模态塌缩、召回时模态鸿沟、更新时重复修订三难。SuperMem把每个记忆单元的文本与原生媒体绑进同一条一级超边、再把单元嵌进二级"情景"超边，<strong>不需要额外LLM调用</strong>；跨模态召回只给超过各自每查询中位数的模态计分，整单元带原始媒体交付，保守合并去重、旧信息标记被取代。
+<strong>为什么重要</strong>：Agent记忆正从"文本RAG"走向全模态，SuperMem给出第一个"存-召-更"三环节都不丢模态信息的结构方案——个人AI助手与多模态copilot的长期记忆层可以抄的近期最优作业。
+📄 <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.51000">arXiv:2612.51000</a>
+📅12月31日</p>
+<hr />
+<p><em>本篇为周六合辑（周末72小时窗口，覆盖12月30日至1月2日晨；昨日周五帖已覆盖12月31日窗口大部分内容，今日只收录其未含的新事件，各条按实际来源日期标注）。去重说明：Grok
+5为美西12月31日官宣（北京1月1日凌晨，昨日8AM运行时尚未官宣，正常当日收录，非预告——9月Grok
+4.7"预告≠发货"规则已核验ship
+date）；RAISE法案生效日=1月1日当地（28日小时报仅预告周五生效，生效本体为新事件）；人工智能法草案全文公布为12-29帖"提请初审（全文未公开）"的阶段推进新层（第71条反制/销毁条款/境外适用均为首次曝光）；Anthropic
+Sift事件与12-30帖"CTO为两起隐私事件道歉"快讯为同一事件，本帖收录12-31公告全文细节+两年半跨度新事实层；弗吉尼亚紧急状态12-31签署（北京1月1日铺开，超周五帖窗口起点之后）。拒收记录：美光2027
+HBM售罄（12-17财报会旧事实re-report，12-18帖已报财报本体）；模塑申城2.0（12月29日发布，超72h窗）；Sand.ai
+MAGI-2开源（12月29日官宣，超72h窗，12-31小时报再刷拒收）；AMD RDNA 5
+192CU（单一传闻）；台积电Q1涨价（12-29/30帖已报）；FCC Starcloud
+8.8万颗卫星在轨数据中心（12-14帖已报FCC在轨许可系列）；英伟达2027指引下调预测/Axe
+Compute芯片替代/Luria双人赛论/CoreWeave破产论/Fool与Trefis年度盘点（市场观点批量拒）；汪滔道歉（12-29个人观点）；马斯克"Grok通往第一"表态（并入Grok
+5本体）；蚂蚁Venus-Omni-1.5（12-30 arXiv
+2612.45903，V1本体9月12日发布、超窗）。补录0条：Sift公告/OpenAI桌面端回传/River-1源时刻均落于昨日08:00运行之后，属正常当日新闻。论文4篇为12月31日提交批次（周六days=3规则），arXiv
+ID对全部近期帖grep零命中。搜索后端Tavily当日恢复正常。</em></p>
+
+        </div>
+
+        <div class="post-share">
+            <span class="post-share-label">分享到</span>
+            <button class="share-btn share-wechat" id="share-wechat" aria-label="微信分享">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8.691 2.188C3.891 2.188 0 5.476 0 9.53c0 2.212 1.17 4.203 3.002 5.55a.59.59 0 0 1 .213.665l-.39 1.48c-.019.07-.048.141-.048.213 0 .163.13.295.29.295a.326.326 0 0 0 .167-.054l1.903-1.114a.864.864 0 0 1 .717-.098 10.16 10.16 0 0 0 2.837.403c.276 0 .543-.027.811-.05-.857-2.578.157-4.972 1.932-6.446 1.703-1.415 3.882-1.98 5.853-1.838-.576-3.583-4.196-6.348-8.596-6.348zM5.785 5.991c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 0 1-1.162 1.178A1.17 1.17 0 0 1 4.623 7.17c0-.651.52-1.18 1.162-1.18zm5.813 0c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 0 1-1.162 1.178 1.17 1.17 0 0 1-1.162-1.178c0-.651.52-1.18 1.162-1.18zm5.34 2.867c-1.797-.052-3.746.512-5.28 1.786-1.72 1.428-2.687 3.72-1.78 6.22.942 2.453 3.666 4.229 6.884 4.229.826 0 1.622-.12 2.361-.336a.722.722 0 0 1 .598.082l1.584.926a.272.272 0 0 0 .14.047c.134 0 .24-.111.24-.247 0-.06-.023-.12-.038-.177l-.327-1.233a.582.582 0 0 1-.023-.156.49.49 0 0 1 .201-.398C23.024 18.48 24 16.82 24 14.98c0-3.21-2.931-5.837-6.656-6.088V8.89c-.135-.01-.27-.027-.407-.03zm-2.53 3.274c.535 0 .969.44.969.982a.976.976 0 0 1-.969.983.976.976 0 0 1-.969-.983c0-.542.434-.982.97-.982zm4.844 0c.535 0 .969.44.969.982a.976.976 0 0 1-.969.983.976.976 0 0 1-.969-.983c0-.542.434-.982.969-.982z"/></svg>
+                <span>微信</span>
+            </button>
+            <a class="share-btn share-weibo" id="share-weibo" href="#" target="_blank" rel="noopener" aria-label="微博分享">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M10.098 20.323c-3.977.391-7.414-1.406-7.672-4.02-.259-2.609 2.759-5.047 6.74-5.441 3.979-.394 7.413 1.404 7.671 4.018.259 2.6-2.759 5.049-6.739 5.443zM9.05 17.219c-.384.616-1.208.884-1.829.602-.612-.279-.793-.991-.406-1.593.379-.595 1.176-.861 1.793-.601.622.263.82.972.442 1.592zm1.27-1.627c-.141.237-.449.353-.689.253-.236-.09-.313-.361-.177-.586.138-.227.436-.346.672-.24.239.09.315.36.194.573zm.176-2.719c-1.893-.493-4.033.45-4.857 2.118-.836 1.704-.026 3.591 1.886 4.21 1.983.64 4.318-.341 5.132-2.179.8-1.793-.201-3.642-2.161-4.149zm7.563-1.224c-.346-.105-.579-.18-.405-.649.389-1.061.428-1.978.008-2.635-.793-1.242-2.964-1.175-5.458-.034 0 0-.783.343-.583-.279.383-1.215.324-2.229-.27-2.816-1.35-1.334-4.947.047-8.028 3.084C1.199 10.49 0 12.598 0 14.403c0 3.459 4.438 5.558 8.783 5.558 5.693 0 9.482-3.307 9.482-5.933 0-1.588-1.339-2.488-2.206-2.779zm1.719-5.615c-.077.203-.255.34-.46.36l-.349.031c-.22.019-.287-.104-.162-.271l.137-.183c.106-.141.149-.306.122-.466-.026-.157-.124-.291-.267-.366l-.331-.176c-.22-.116-.28-.298-.146-.46.133-.163.361-.22.574-.128l.331.176c.355.188.588.53.641.923.025.182.004.368-.09.56zm2.024-2.187c-.182.477-.603.8-1.087.843l-.824.073c-.518.045-.675-.244-.38-.641l.323-.431c.252-.335.357-.728.295-1.095-.06-.368-.29-.68-.63-.86l-.782-.416c-.517-.276-.659-.699-.344-1.081.314-.383.853-.517 1.354-.252l.781.416c.889.473 1.468 1.325 1.602 2.309.06.454.01.917-.308 1.135z"/></svg>
+                <span>微博</span>
+            </a>
+            <button class="share-btn share-link" id="share-link" aria-label="复制链接">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+                <span>复制链接</span>
+            </button>
+        </div>
+
+        <div class="share-qr-modal" id="share-qr-modal">
+            <div class="share-qr-content">
+                <button class="share-qr-close" id="share-qr-close" aria-label="关闭">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                </button>
+                <p class="share-qr-title">微信扫码分享</p>
+                <img id="share-qr-img" src="" alt="二维码">
+                <p class="share-qr-tip">打开微信扫一扫，分享给好友</p>
+            </div>
+        </div>
+
+        
+        <section class="related-posts" aria-labelledby="related-posts-title">
+            <div class="related-posts-header">
+                <span class="related-posts-kicker">Related</span>
+                <h2 id="related-posts-title">推荐阅读</h2>
+            </div>
+            <div class="related-posts-grid">
+                
+                <article class="related-post-card">
+                    <time datetime="2027-01-01T00:00:00.000Z">2027-01-01</time>
+                    <h3><a href="/2027/01/01/ai-daily-2027-01-01/">【AI 日报】NSA等五机构首发&#34;AI削弱算法&#34;替换清单：DSA、P-256、Ed25519首批下架</a></h3>
+                    
+                    
+                    <p>🔦 今日速览 NSA、CISA、NIST等五个美国机构联合发布首份后量子迁移&#34;优先替换算法清单&#34;，DSA、P-256、Ed25519点名最先下架——导火索正是Anthro...</p>
+                    
+                </article>
+                
+                <article class="related-post-card">
+                    <time datetime="2026-12-31T00:00:00.000Z">2026-12-31</time>
+                    <h3><a href="/2026/12/31/ai-daily-2026-12-31/">【AI 日报】NYT曝SpaceX用Claude输出秘密训练Grok一年，百余人蒸馏项目遭封禁</a></h3>
+                    
+                    
+                    <p>🔦 今日速览 《纽约时报》曝SpaceX长达一年用Claude的回答训练Grok，被Anthropic拉黑后工程师转用个人账号与第三方渠道绕闸，蒸馏项目最终关停——背景是...</p>
+                    
+                </article>
+                
+                <article class="related-post-card">
+                    <time datetime="2026-12-30T00:00:00.000Z">2026-12-30</time>
+                    <h3><a href="/2026/12/30/ai-daily-2026-12-30/">【AI 日报】谷歌SEC披露两款Gemini 4模型代码遭窃：攻击者借员工凭证闯入</a></h3>
+                    
+                    
+                    <p>🔦 今日速览Alphabet向美国证交会披露：攻击者12月24日利用员工凭证漏洞闯入云测试环境，窃取Gemini 4 Hydrogen与Gemini 4 Carbon两个...</p>
+                    
+                </article>
+                
+                <article class="related-post-card">
+                    <time datetime="2026-12-29T00:00:00.000Z">2026-12-29</time>
+                    <h3><a href="/2026/12/29/ai-daily-2026-12-29/">【AI 日报】中国首部人工智能法草案提请审议：81条六章、按风险分级监管</a></h3>
+                    
+                    
+                    <p>🔦 今日速览 新华社消息，人工智能法草案12月28日提请全国人大常委会审议，共81条、分六章，拟设国家级统筹机构、按风险分级分类监管，这是中国首部覆盖AI全生命周期的综合...</p>
+                    
+                </article>
+                
+            </div>
+        </section>
+        
+
+        <nav class="post-nav">
+            <div class="post-nav-inner">
+                
+                
+                <a href="/2027/01/01/ai-daily-2027-01-01/" class="post-nav-link post-nav-next">
+                    <span class="nav-dir">下一篇 →</span>
+                    <span class="nav-title">【AI 日报】NSA等五机构首发&#34;AI削弱算法&#34;替换清单：DSA、P-256、Ed25519首批下架</span>
+                </a>
+                
+            </div>
+        </nav>
+    </div>
+
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+    </button>
+</article>
+
+<script>
+(function() {
+    // Reading progress
+    const progressBar = document.getElementById('reading-progress');
+    if (progressBar) {
+        window.addEventListener('scroll', function() {
+            const scrollTop = window.scrollY || document.documentElement.scrollTop;
+            const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+            progressBar.style.width = progress + '%';
+        });
+    }
+
+    // Back to top
+    const backToTop = document.getElementById('back-to-top');
+    if (backToTop) {
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 400) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+        backToTop.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    }
+
+    // Share buttons
+    var pageUrl = encodeURIComponent(location.href);
+    var pageTitle = encodeURIComponent(document.title);
+
+    var weiboBtn = document.getElementById('share-weibo');
+    if (weiboBtn) {
+        weiboBtn.href = 'https://service.weibo.com/share/share.php?url=' + pageUrl + '&title=' + pageTitle;
+    }
+
+    var wechatBtn = document.getElementById('share-wechat');
+    var qrModal = document.getElementById('share-qr-modal');
+    var qrClose = document.getElementById('share-qr-close');
+    var qrImg = document.getElementById('share-qr-img');
+    if (wechatBtn && qrModal && qrImg) {
+        wechatBtn.addEventListener('click', function() {
+            qrImg.src = 'https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=' + encodeURIComponent(location.href);
+            qrModal.classList.add('active');
+        });
+        qrClose.addEventListener('click', function() {
+            qrModal.classList.remove('active');
+        });
+        qrModal.addEventListener('click', function(e) {
+            if (e.target === qrModal) qrModal.classList.remove('active');
+        });
+    }
+
+    var linkBtn = document.getElementById('share-link');
+    if (linkBtn) {
+        linkBtn.addEventListener('click', function() {
+            navigator.clipboard.writeText(location.href).then(function() {
+                var span = linkBtn.querySelector('span');
+                var orig = span.textContent;
+                span.textContent = '已复制';
+                linkBtn.classList.add('copied');
+                setTimeout(function() {
+                    span.textContent = orig;
+                    linkBtn.classList.remove('copied');
+                }, 2000);
+            });
+        });
+    }
+
+    // TOC generation & highlight
+    const content = document.getElementById('post-content');
+    const tocNav = document.getElementById('toc-nav');
+
+    // Label-pill: 给"<p><strong>事件简述：</strong>……" 这种段首短标签型 strong 加 class
+    // 仅当：strong 是 p 的首个节点 + 后面紧跟冒号 + strong 内容 ≤ 8 字
+    if (content) {
+        content.querySelectorAll('p > strong:first-child').forEach(function(s) {
+            if (s.previousSibling) return;
+            var next = s.nextSibling;
+            if (!next || next.nodeType !== 3) return;
+            if (!/^\s*[:：]/.test(next.nodeValue)) return;
+            var txt = s.textContent.replace(/\s+/g, '').trim();
+            if (txt.length > 6) return;  // 长标题（如"1. 记忆即护城河"）不药丸化
+            s.classList.add('inline-label');
+        });
+    }
+
+    if (!content || !tocNav) return;
+
+    const mermaidPattern = /^(flowchart|graph|sequenceDiagram|classDiagram|stateDiagram|stateDiagram-v2|erDiagram|gantt|pie|journey|timeline|mindmap|quadrantChart|gitGraph|C4Context)\b/;
+    const mermaidBlocks = Array.prototype.slice.call(content.querySelectorAll('pre > code.language-mermaid, pre > code.lang-mermaid, pre > code.mermaid'));
+    content.querySelectorAll('figure.highlight.plaintext, figure.highlight.text').forEach(function(figure) {
+        var codePre = figure.querySelector('td.code pre');
+        if (!codePre) return;
+        var source = Array.prototype.map.call(codePre.querySelectorAll('.line'), function(line) {
+            return line.textContent;
+        }).join('\n').trim();
+        if (mermaidPattern.test(source)) {
+            mermaidBlocks.push({ textContent: source, parentNode: figure.parentNode, replaceTarget: figure });
+        }
+    });
+
+    if (mermaidBlocks.length) {
+        mermaidBlocks.forEach(function(code, i) {
+            var diagram = document.createElement('div');
+            diagram.className = 'mermaid';
+            diagram.textContent = code.textContent;
+            diagram.id = 'mermaid-diagram-' + i;
+            (code.replaceTarget || code.parentNode).replaceWith(diagram);
+        });
+
+        var script = document.createElement('script');
+        script.src = '/js/vendor/mermaid.min.js?v=1';
+        script.onload = function() {
+            mermaid.initialize({
+                startOnLoad: false,
+                securityLevel: 'strict',
+                theme: document.documentElement.dataset.theme === 'dark' ? 'dark' : 'default'
+            });
+            mermaid.run({ querySelector: '.mermaid' }).catch(function(err) {
+                console.error('Mermaid render failed:', err);
+            });
+        };
+        document.head.appendChild(script);
+    }
+
+    const headings = content.querySelectorAll('h2, h3, h4');
+    if (headings.length < 2) {
+        document.getElementById('toc-sidebar').style.display = 'none';
+        return;
+    }
+
+    const tocItems = [];
+    headings.forEach(function(h, i) {
+        if (!h.id) h.id = 'toc-h-' + i;
+        var a = document.createElement('a');
+        a.href = '#' + h.id;
+        a.textContent = h.textContent;
+        a.className = 'toc-link toc-' + h.tagName.toLowerCase();
+        a.dataset.target = h.id;
+        a.addEventListener('click', function(e) {
+            e.preventDefault();
+            document.getElementById(h.id).scrollIntoView({ behavior: 'smooth', block: 'start' });
+            history.replaceState(null, null, '#' + h.id);
+        });
+        tocNav.appendChild(a);
+        tocItems.push({ el: a, target: h });
+    });
+
+    // Highlight current heading
+    var currentActive = null;
+    function updateActive() {
+        var scrollPos = window.scrollY + 120;
+        var active = null;
+        for (var i = tocItems.length - 1; i >= 0; i--) {
+            if (tocItems[i].target.offsetTop <= scrollPos) {
+                active = tocItems[i].el;
+                break;
+            }
+        }
+        if (!active && tocItems.length) active = tocItems[0].el;
+        if (currentActive === active) return;
+        if (currentActive) currentActive.classList.remove('active');
+        if (active) active.classList.add('active');
+        currentActive = active;
+    }
+    window.addEventListener('scroll', updateActive, { passive: true });
+    updateActive();
+})();
+</script>
+
+    </main>
+    
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-stats" aria-label="Site statistics">
+            <span class="footer-stat">
+                <span class="footer-stat-label">访问量</span>
+                <strong id="busuanzi_value_site_pv">--</strong>
+            </span>
+            <span class="footer-stat">
+                <span class="footer-stat-label">访客</span>
+                <strong id="busuanzi_value_site_uv">--</strong>
+            </span>
+            <span class="footer-stat">
+                <span class="footer-stat-label">文章</span>
+                <strong>198</strong>
+            </span>
+            <span class="footer-stat" title="sitemap.xml 中可索引 URL 数">
+                <span class="footer-stat-label">索引页</span>
+                <strong id="site-index-count">--</strong>
+            </span>
+        </div>
+        <p class="copyright">
+            &copy; 2017 - 2027 
+            Garry Xu
+        </p>
+        <p class="powered">Powered by <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a> & Modern</p>
+    </div>
+</footer>
+<script>
+(function() {
+    var el = document.getElementById('site-index-count');
+    if (!el || !window.fetch) return;
+    fetch('/sitemap.xml', { cache: 'no-store' })
+        .then(function(res) {
+            if (!res.ok) throw new Error('sitemap unavailable');
+            return res.text();
+        })
+        .then(function(xml) {
+            var count = (xml.match(/<url>/g) || []).length;
+            el.textContent = count ? String(count) : '--';
+        })
+        .catch(function() {
+            el.textContent = '--';
+        });
+})();
+</script>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+
+    <script src="/js/theme.js"></script>
+</body>
+</html>
